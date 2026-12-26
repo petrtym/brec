@@ -10,6 +10,11 @@ Scores edited IFC building models. The package holds
 This is not the official BIM-Edit evaluator, which is not public. The protocol was re-implemented from its description and then
 extended (see *Differences*), so scores must not be compared with published BIM-Edit scores.
 
+## Browse
+
+Download `viewer.html` and open it in a browser. It shows every task with its request, the corrections made to it and the outcome
+of each condition and model. It needs no installation and works offline.
+
 ## Install
 
 Python 3.10 or later.
