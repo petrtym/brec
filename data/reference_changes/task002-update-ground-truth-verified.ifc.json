@@ -1,0 +1,71 @@
+{
+"source": "simple/task002-update-ground-truth.ifc",
+"sha256": "fe84f18e96adda7ac15611bb7a8bd8ed5d373ab3b2585fc066fc142d1c9f6b81",
+"delete": [
+[
+9467,
+1
+],
+[
+9481,
+1
+],
+[
+9491,
+4
+],
+[
+9505,
+1
+],
+[
+9665,
+1
+]
+],
+"insert": [
+[
+9467,
+[
+"#10078=IFCBUILDINGELEMENTPROXY('3V7aXQZ4DAiBUCTilxuAv8',#18,'M_Muntin Pattern_2x2:M_Muntin Pattern_2x2:1605408',$,'M_Muntin Pattern_2x2:M_Muntin Pattern_2x2',#10077,#10074,'1607671',.NOTDEFINED.);\r\n"
+]
+],
+[
+9481,
+[
+"#10092=IFCBUILDINGELEMENTPROXY('3V7aXQZ4DAiBUCTilxuAv9',#18,'M_Trim-Window-Exterior-Flat:with Sill:1605409',$,'M_Trim-Window-Exterior-Flat:with Sill',#10091,#10088,'1607672',.NOTDEFINED.);\r\n"
+]
+],
+[
+9491,
+[
+"#10106=IFCBUILDINGELEMENTPROXY('3V7aXQZ4DAiBUCTilxuAvA',#10333,'M_Trim-Window-Interior-Flat:Picture Frame:1605410',$,'M_Trim-Window-Interior-Flat:Picture Frame',#10332,#10099,'1607673',.NOTDEFINED.);\r\n"
+]
+],
+[
+9502,
+[
+"#10117=IFCRELCONTAINEDINSPATIALSTRUCTURE('2JF4e6axWHqu3u0C5FZlmi',#10327,$,$,(#10078,#10092,#561,#9529,#627,#9503,#1432,#605,#10063,#1297,#10106,#1488,#10047,#1377,#583),#37);\r\n"
+]
+],
+[
+9662,
+[
+"#10316=IFCRELCONTAINEDINSPATIALSTRUCTURE('0w8vcze9y43BUg91vqOPTn',#10326,$,$,(#1468),#303);\r\n"
+]
+],
+[
+9671,
+[
+"#10326=IFCOWNERHISTORY(#17,#2,$,.MODIFIED.,1796918251,#17,#2,1776925181);\r\n",
+"#10327=IFCOWNERHISTORY(#17,#2,$,.MODIFIED.,1796918251,#17,#2,1776925181);\r\n",
+"#10328=IFCCARTESIANPOINT((19.2,11.6,2.4));\r\n",
+"#10329=IFCDIRECTION((1.,0.,0.));\r\n",
+"#10330=IFCDIRECTION((0.,1.,0.));\r\n",
+"#10331=IFCAXIS2PLACEMENT3D(#10328,#10329,#10330);\r\n",
+"#10332=IFCLOCALPLACEMENT(#36,#10331);\r\n",
+"#10333=IFCOWNERHISTORY(#17,#2,$,.MODIFIED.,1796918251,#17,#2,1776925181);\r\n"
+]
+]
+]
+}

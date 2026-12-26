@@ -1,0 +1,25 @@
+{
+"source": "complex/98045f4e473f.ifc",
+"sha256": "3cc505e95c2be0a8153fac19b4112334d173c7fca4a2d02681050188213653c5",
+"delete": [
+[
+103858,
+1
+]
+],
+"insert": [
+[
+103858,
+[
+"#103977=IFCRELCONNECTSPATHELEMENTS('3qKnIix9pKcYFTogFpScXe',#104360,'2QS621lD51vfaO5mAA7tdk|2QS621lD51vfaO5mAA7tag','Structural',$,#1608,#1586,(),(),.ATEND.,.ATPATH.);\r\n"
+]
+],
+[
+104232,
+[
+"#104361=IFCRELSPACEBOUNDARY('1drKVekH9AiPfZgQ0a6fol',#104360,$,$,#238,#1586,$,.PHYSICAL.,.INTERNAL.);\r\n",
+"#104362=IFCRELSPACEBOUNDARY('2N0vsSCWLEggFlfS7KLFbO',#104360,$,$,#252,#1586,$,.PHYSICAL.,.INTERNAL.);\r\n"
+]
+]
+]
+}

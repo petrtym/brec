@@ -1,0 +1,18 @@
+{
+"source": "complex/0e29802b440f.ifc",
+"sha256": "79c34510cec9c43737e8b3383a8f8232ff80844bfb4904f1eacde5879cd029bd",
+"delete": [
+[
+4363407,
+1
+]
+],
+"insert": [
+[
+4363407,
+[
+"#4363781=IFCRELCONNECTSPATHELEMENTS('0T1YQ_Bdf2QUu4sNtvmKye',#4364926,'1IXN5ureb2ihWkvShIeq6Z|153QDldl9AdhGy6O1dePed','Structural',$,#3217724,#31139,(),(),.ATEND.,.ATPATH.);\r\n"
+]
+]
+]
+}

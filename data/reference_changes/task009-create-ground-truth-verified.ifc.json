@@ -1,0 +1,44 @@
+{
+"source": "simple/task009-create-ground-truth.ifc",
+"sha256": "4158525351515df2ad096a94b8d136b328fe68803762cc552a6c08abda2881b7",
+"delete": [
+[
+2577,
+4
+],
+[
+2657,
+1
+],
+[
+2773,
+1
+]
+],
+"insert": [
+[
+2577,
+[
+"#3318=IFCBUILDINGELEMENTPROXY('1BXMVsL3b4YOpeNFnqRnHr',#3579,'M_Trim-Window-Interior-Flat:Picture Frame:1604212',$,'M_Trim-Window-Interior-Flat:Picture Frame',#3578,#3311,'1604212',.NOTDEFINED.);\r\n"
+]
+],
+[
+2654,
+[
+"#3395=IFCRELCONTAINEDINSPATIALSTRUCTURE('2JF4e6axWHqu3u0C5FZlmi',#3573,$,$,(#3359,#3304,#613,#657,#1415,#3275,#591,#3290,#3258,#3337,#3318,#1550,#3381,#1495,#635),#37);\r\n"
+]
+],
+[
+2779,
+[
+"#3573=IFCOWNERHISTORY(#17,#2,$,.MODIFIED.,1796917704,#17,#2,1776925181);\r\n",
+"#3574=IFCCARTESIANPOINT((29.2,2.9,2.4));\r\n",
+"#3575=IFCDIRECTION((-1.,0.,0.));\r\n",
+"#3576=IFCDIRECTION((0.,-1.,0.));\r\n",
+"#3577=IFCAXIS2PLACEMENT3D(#3574,#3575,#3576);\r\n",
+"#3578=IFCLOCALPLACEMENT(#36,#3577);\r\n",
+"#3579=IFCOWNERHISTORY(#17,#2,$,.MODIFIED.,1796917704,#17,#2,1776925181);\r\n"
+]
+]
+]
+}

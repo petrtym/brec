@@ -1,0 +1,2569 @@
+task_id,condition,strict,geometry,semantics,topology,score,cost_usd
+COL-CRE-DIR-A-001,code,0,1.0,0.5625,1.0,0.8542,0.0031
+COL-CRE-DIR-A-001,"code, minimal prompt",0,0.8763,0.5,1.0,0.7921,0.0031
+COL-CRE-DIR-A-001,code + text view,0,1.0,0.5,1.0,0.8333,0.0054
+COL-CRE-DIR-A-001,direct,0,1.0,0.875,1.0,0.9583,0.0027
+COL-CRE-DIR-A-001,"direct, no feedback",0,1.0,0.875,1.0,0.9583,0.0018
+COL-CRE-DIR-A-001,direct + graph,0,1.0,0.875,1.0,0.9583,0.002
+COL-CRE-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.006
+COL-CRE-DIR-A-002,"code, minimal prompt",0,0.7921,0.5,1.0,0.764,0.0028
+COL-CRE-DIR-A-002,code + text view,0,1.0,0.5,1.0,0.8333,0.0042
+COL-CRE-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0019
+COL-CRE-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0021
+COL-CRE-DIR-A-002,direct + graph,0,0.7921,1.0,1.0,0.9307,0.0021
+COL-CRE-DIR-R-001,code,0,0.9989,0.625,1.0,0.8746,0.0039
+COL-CRE-DIR-R-001,"code, minimal prompt",0,0.9989,0.625,1.0,0.8746,0.0047
+COL-CRE-DIR-R-001,code + text view,0,0.9989,0.5625,1.0,0.8538,0.0051
+COL-CRE-DIR-R-001,direct,1,0.9981,1.0,1.0,0.9994,0.0062
+COL-CRE-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0093
+COL-CRE-DIR-R-001,direct + graph,1,0.9981,1.0,1.0,0.9994,0.0023
+COL-CRE-DIR-R-002,code,0,1.0,0.625,1.0,0.875,0.0039
+COL-CRE-DIR-R-002,"code, minimal prompt",0,0.7987,0.5625,1.0,0.7871,0.004
+COL-CRE-DIR-R-002,code + text view,0,1.0,0.5625,1.0,0.8542,0.0039
+COL-CRE-DIR-R-002,direct,0,0.7943,1.0,1.0,0.9314,0.0034
+COL-CRE-DIR-R-002,"direct, no feedback",0,1.0,0.875,1.0,0.9583,0.0052
+COL-CRE-DIR-R-002,direct + graph,0,0.7943,1.0,1.0,0.9314,0.0048
+COL-CRE-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0061
+COL-CRE-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0043
+COL-CRE-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0083
+COL-CRE-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0017
+COL-CRE-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0017
+COL-CRE-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+COL-CRE-SPA-R-001,code,0,0.9918,0.625,0.3,0.6389,0.0086
+COL-CRE-SPA-R-001,"code, minimal prompt",0,0.9989,0.625,0.3,0.6413,0.0091
+COL-CRE-SPA-R-001,code + text view,0,0.999,0.6875,1.0,0.8955,0.0109
+COL-CRE-SPA-R-001,direct,1,0.9981,1.0,1.0,0.9994,0.0136
+COL-CRE-SPA-R-001,"direct, no feedback",1,0.9981,1.0,1.0,0.9994,0.0149
+COL-CRE-SPA-R-001,direct + graph,0,0.9977,1.0,1.0,0.9992,0.0135
+COL-CRE-SPA-R-002,code,0,1.0,0.5,0.65,0.7167,0.0026
+COL-CRE-SPA-R-002,"code, minimal prompt",0,1.0,0.5,0.65,0.7167,0.0035
+COL-CRE-SPA-R-002,code + text view,0,1.0,0.5,0.65,0.7167,0.0025
+COL-CRE-SPA-R-002,direct,0,0.9675,1.0,0.65,0.8725,0.0035
+COL-CRE-SPA-R-002,"direct, no feedback",0,0.9675,1.0,0.65,0.8725,0.0051
+COL-CRE-SPA-R-002,direct + graph,0,0.9675,1.0,0.65,0.8725,0.0043
+COL-CRE-TOP-A-001,code,0,1.0,0.6875,1.0,0.8958,0.0064
+COL-CRE-TOP-A-001,"code, minimal prompt",0,1.0,0.6875,1.0,0.8958,0.005
+COL-CRE-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0069
+COL-CRE-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0041
+COL-CRE-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0037
+COL-CRE-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0047
+COL-CRE-TOP-R-002,code,0,0.9901,0.5,0.65,0.7134,0.0051
+COL-CRE-TOP-R-002,"code, minimal prompt",0,1.0,0.75,0.65,0.8,0.0036
+COL-CRE-TOP-R-002,code + text view,0,1.0,0.5,0.65,0.7167,0.0086
+COL-CRE-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0061
+COL-CRE-TOP-R-002,"direct, no feedback",0,0.9675,1.0,0.65,0.8725,0.0053
+COL-CRE-TOP-R-002,direct + graph,0,0.8534,0.875,1.0,0.9095,0.008
+COL-DEL-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0016
+COL-DEL-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.002
+COL-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+COL-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0012
+COL-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+COL-DEL-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0025
+COL-DEL-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0021
+COL-DEL-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+COL-DEL-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0036
+COL-DEL-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0081
+COL-DEL-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0024
+COL-DEL-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0017
+COL-DEL-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.002
+COL-DEL-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0022
+COL-DEL-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.003
+COL-DEL-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0038
+COL-DEL-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0046
+COL-DEL-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+COL-DEL-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0024
+COL-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0013
+COL-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+COL-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.0016
+COL-DEL-SPA-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0018
+COL-DEL-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0031
+COL-DEL-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0015
+COL-DEL-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+COL-DEL-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+COL-DEL-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.004
+COL-DEL-SPA-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0081
+COL-DEL-SPA-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0134
+COL-DEL-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0089
+COL-DEL-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0082
+COL-DEL-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0068
+COL-DEL-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0034
+COL-DEL-SPA-R-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0024
+COL-DEL-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0036
+COL-DEL-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.003
+COL-DEL-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0028
+COL-DEL-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.004
+COL-DEL-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0025
+COL-DEL-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+COL-DEL-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0028
+COL-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0016
+COL-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0021
+COL-DEL-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0017
+COL-DEL-TOP-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0022
+COL-DEL-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.011
+COL-DEL-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0102
+COL-DEL-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0071
+COL-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0014
+COL-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0011
+COL-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0036
+COL-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.003
+COL-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0026
+COL-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0039
+COL-UPD-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0022
+COL-UPD-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0014
+COL-UPD-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0057
+COL-UPD-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.001
+COL-UPD-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+COL-UPD-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0008
+COL-UPD-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0013
+COL-UPD-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0008
+COL-UPD-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0025
+COL-UPD-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.003
+COL-UPD-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0025
+COL-UPD-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0065
+COL-UPD-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.001
+COL-UPD-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0011
+COL-UPD-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+COL-UPD-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0027
+COL-UPD-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0025
+COL-UPD-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.001
+COL-UPD-SPA-A-001,code,0,0.0,0.0,1.0,0.3333,0.0029
+COL-UPD-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0048
+COL-UPD-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0038
+COL-UPD-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0016
+COL-UPD-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+COL-UPD-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0019
+COL-UPD-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.0065
+COL-UPD-SPA-A-002,"code, minimal prompt",0,0.0,0.0,0.85,0.2833,0.0048
+COL-UPD-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.005
+COL-UPD-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0017
+COL-UPD-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0019
+COL-UPD-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+COL-UPD-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0025
+COL-UPD-SPA-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0038
+COL-UPD-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0048
+COL-UPD-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0035
+COL-UPD-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0028
+COL-UPD-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0043
+COL-UPD-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0053
+COL-UPD-TOP-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0068
+COL-UPD-TOP-A-001,code + text view,0,0.0,0.0,1.0,0.3333,0.0042
+COL-UPD-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0029
+COL-UPD-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+COL-UPD-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0028
+COL-UPD-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0054
+COL-UPD-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0052
+COL-UPD-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0069
+COL-UPD-TOP-A-002,direct,0,0.0,0.0,0.0,0.0,0.0021
+COL-UPD-TOP-A-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0019
+COL-UPD-TOP-A-002,direct + graph,0,0.0,0.0,0.0,0.0,0.002
+COL-UPD-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0027
+COL-UPD-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0034
+COL-UPD-TOP-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.009
+COL-UPD-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.011
+COL-UPD-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0116
+COL-UPD-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0072
+COL-UPD-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0023
+COL-UPD-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0027
+COL-UPD-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0045
+COL-UPD-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0033
+COL-UPD-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0032
+COL-UPD-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+DOR-CRE-DIR-A-001,code,0,0.8624,0.75,0.9222,0.8449,0.0116
+DOR-CRE-DIR-A-001,"code, minimal prompt",0,0.8624,0.75,0.9222,0.8449,0.0074
+DOR-CRE-DIR-A-001,code + text view,0,0.8624,0.75,0.9222,0.8449,0.0097
+DOR-CRE-DIR-A-001,direct,0,0.4075,1.0,1.0,0.8025,0.0025
+DOR-CRE-DIR-A-001,"direct, no feedback",0,0.4075,1.0,1.0,0.8025,0.0024
+DOR-CRE-DIR-A-001,direct + graph,0,0.4075,1.0,1.0,0.8025,0.0033
+DOR-CRE-DIR-A-002,code,0,0.9498,0.5625,1.0,0.8374,0.0134
+DOR-CRE-DIR-A-002,"code, minimal prompt",0,0.8203,0.5,1.0,0.7734,0.0071
+DOR-CRE-DIR-A-002,code + text view,0,0.9498,0.6875,1.0,0.8791,0.0102
+DOR-CRE-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0029
+DOR-CRE-DIR-A-002,"direct, no feedback",0,0.3564,1.0,1.0,0.7855,0.0022
+DOR-CRE-DIR-A-002,direct + graph,0,0.3564,1.0,1.0,0.7855,0.0024
+DOR-CRE-DIR-A-003,code,0,0.9498,0.5625,1.0,0.8374,0.0096
+DOR-CRE-DIR-A-003,"code, minimal prompt",0,0.9498,0.5,1.0,0.8166,0.0089
+DOR-CRE-DIR-A-003,code + text view,0,0.9742,0.6875,1.0,0.8872,0.0113
+DOR-CRE-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0029
+DOR-CRE-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0022
+DOR-CRE-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.003
+DOR-CRE-DIR-R-001,code,0,1.0,0.5,1.0,0.8333,0.0114
+DOR-CRE-DIR-R-001,"code, minimal prompt",0,0.8646,0.5625,1.0,0.809,0.0111
+DOR-CRE-DIR-R-001,code + text view,0,0.8554,0.8125,1.0,0.8893,0.0197
+DOR-CRE-DIR-R-001,direct,0,0.3956,1.0,1.0,0.7985,0.0136
+DOR-CRE-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0094
+DOR-CRE-DIR-R-001,direct + graph,0,0.3956,1.0,1.0,0.7985,0.011
+DOR-CRE-DIR-R-003,code,0,0.9487,0.5556,1.0,0.8348,0.009
+DOR-CRE-DIR-R-003,"code, minimal prompt",0,0.9717,0.5556,1.0,0.8424,0.0065
+DOR-CRE-DIR-R-003,code + text view,0,0.9372,0.7222,1.0,0.8865,0.0186
+DOR-CRE-DIR-R-003,direct,0,0.8296,1.0,1.0,0.9432,0.0054
+DOR-CRE-DIR-R-003,"direct, no feedback",0,0.8296,1.0,1.0,0.9432,0.0103
+DOR-CRE-DIR-R-003,direct + graph,0,0.8296,1.0,1.0,0.9432,0.0104
+DOR-CRE-SPA-A-001,code,0,0.8624,0.75,0.7667,0.793,0.021
+DOR-CRE-SPA-A-001,"code, minimal prompt",0,0.8624,0.75,0.7667,0.793,0.0132
+DOR-CRE-SPA-A-001,code + text view,0,0.8986,1.0,0.825,0.9079,0.0124
+DOR-CRE-SPA-A-001,direct,1,0.9895,1.0,1.0,0.9965,0.0026
+DOR-CRE-SPA-A-001,"direct, no feedback",1,0.9895,1.0,1.0,0.9965,0.0021
+DOR-CRE-SPA-A-001,direct + graph,1,0.9895,1.0,1.0,0.9965,0.0032
+DOR-CRE-SPA-A-003,code,0,0.7654,0.8125,0.7667,0.7815,0.0099
+DOR-CRE-SPA-A-003,"code, minimal prompt",0,1.0,1.0,0.7667,0.9222,0.0064
+DOR-CRE-SPA-A-003,code + text view,0,0.0,1.0,0.0,0.3333,0.0131
+DOR-CRE-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0023
+DOR-CRE-SPA-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+DOR-CRE-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0026
+DOR-CRE-SPA-R-001,code,0,0.0,0.0,0.0,0.0,0.0244
+DOR-CRE-SPA-R-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0162
+DOR-CRE-SPA-R-001,code + text view,0,0.0,0.0,0.0,0.0,0.0232
+DOR-CRE-SPA-R-001,direct,0,0.0,0.0,0.0,0.0,0.0076
+DOR-CRE-SPA-R-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0104
+DOR-CRE-SPA-R-001,direct + graph,0,0.0,0.0,0.0,0.0,0.0101
+DOR-CRE-SPA-R-002,code,0,0.6876,0.5,0.7667,0.6514,0.008
+DOR-CRE-SPA-R-002,"code, minimal prompt",0,0.6876,0.5,0.7667,0.6514,0.0078
+DOR-CRE-SPA-R-002,code + text view,0,0.6876,0.6875,0.7667,0.7139,0.014
+DOR-CRE-SPA-R-002,direct,0,0.9192,1.0,1.0,0.9731,0.0083
+DOR-CRE-SPA-R-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0356
+DOR-CRE-SPA-R-002,direct + graph,0,0.8335,1.0,1.0,0.9445,0.0073
+DOR-CRE-SPA-R-003,code,0,0.9827,0.8333,0.7667,0.8609,0.0142
+DOR-CRE-SPA-R-003,"code, minimal prompt",0,0.9372,1.0,0.65,0.8624,0.0137
+DOR-CRE-SPA-R-003,code + text view,0,1.0,0.8333,0.7667,0.8667,0.0262
+DOR-CRE-SPA-R-003,direct,0,0.8264,1.0,1.0,0.9421,0.0106
+DOR-CRE-SPA-R-003,"direct, no feedback",0,0.8264,1.0,1.0,0.9421,0.0086
+DOR-CRE-SPA-R-003,direct + graph,0,0.8793,1.0,1.0,0.9598,0.0101
+DOR-CRE-TOP-A-001,code,0,0.8624,0.75,0.7667,0.793,0.0087
+DOR-CRE-TOP-A-001,"code, minimal prompt",0,0.8257,0.5,0.7667,0.6975,0.0076
+DOR-CRE-TOP-A-001,code + text view,0,0.7986,0.75,0.7667,0.7718,0.0147
+DOR-CRE-TOP-A-001,direct,0,0.3299,1.0,1.0,0.7766,0.0026
+DOR-CRE-TOP-A-001,"direct, no feedback",0,0.3299,1.0,1.0,0.7766,0.0024
+DOR-CRE-TOP-A-001,direct + graph,0,0.3299,1.0,1.0,0.7766,0.0025
+DOR-CRE-TOP-A-002,code,0,0.7649,1.0,0.9,0.8883,0.0116
+DOR-CRE-TOP-A-002,"code, minimal prompt",0,0.7649,0.6875,0.7667,0.7397,0.0122
+DOR-CRE-TOP-A-002,code + text view,0,0.6969,0.6875,0.6667,0.6837,0.0128
+DOR-CRE-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0026
+DOR-CRE-TOP-A-002,"direct, no feedback",0,0.9304,1.0,1.0,0.9768,0.0026
+DOR-CRE-TOP-A-002,direct + graph,0,0.9304,1.0,1.0,0.9768,0.0024
+DOR-CRE-TOP-A-003,code,0,0.0,0.0,0.0,0.0,0.0211
+DOR-CRE-TOP-A-003,"code, minimal prompt",0,1.0,0.8125,0.7667,0.8597,0.0154
+DOR-CRE-TOP-A-003,code + text view,0,0.9742,0.6875,0.7667,0.8094,0.0144
+DOR-CRE-TOP-A-003,direct,1,1.0,1.0,1.0,1.0,0.002
+DOR-CRE-TOP-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0017
+DOR-CRE-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0052
+DOR-CRE-TOP-R-001,code,0,0.9353,0.5,0.7667,0.734,0.0086
+DOR-CRE-TOP-R-001,"code, minimal prompt",0,0.9256,0.5625,0.7667,0.7516,0.0133
+DOR-CRE-TOP-R-001,code + text view,0,1.0,0.6875,0.7667,0.8181,0.0266
+DOR-CRE-TOP-R-001,direct,0,0.0,0.0,0.0,0.0,0.0097
+DOR-CRE-TOP-R-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0108
+DOR-CRE-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0122
+DOR-DEL-DIR-A-001,code,1,1.0,1.0,1.0,1.0,0.0025
+DOR-DEL-DIR-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0053
+DOR-DEL-DIR-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0037
+DOR-DEL-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0016
+DOR-DEL-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+DOR-DEL-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+DOR-DEL-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0019
+DOR-DEL-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0029
+DOR-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0029
+DOR-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0015
+DOR-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+DOR-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+DOR-DEL-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0022
+DOR-DEL-SPA-A-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0018
+DOR-DEL-SPA-A-001,code + text view,0,1.0,1.0,0.0,0.6667,0.0019
+DOR-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0013
+DOR-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+DOR-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+DOR-DEL-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.0027
+DOR-DEL-SPA-A-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0032
+DOR-DEL-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0037
+DOR-DEL-SPA-A-002,direct,0,0.0,0.0,0.0,0.0,0.0019
+DOR-DEL-SPA-A-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0015
+DOR-DEL-SPA-A-002,direct + graph,0,0.0,0.0,0.0,0.0,0.0015
+DOR-DEL-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0037
+DOR-DEL-SPA-R-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0056
+DOR-DEL-SPA-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0074
+DOR-DEL-SPA-R-001,direct,0,0.0,0.0,0.0,0.0,0.0093
+DOR-DEL-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0092
+DOR-DEL-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+DOR-DEL-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0042
+DOR-DEL-SPA-R-002,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0043
+DOR-DEL-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0091
+DOR-DEL-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0043
+DOR-DEL-SPA-R-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0043
+DOR-DEL-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0056
+DOR-DEL-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0024
+DOR-DEL-TOP-A-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0015
+DOR-DEL-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0019
+DOR-DEL-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0011
+DOR-DEL-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.001
+DOR-DEL-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0009
+DOR-DEL-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0012
+DOR-DEL-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0008
+DOR-DEL-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0016
+DOR-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0009
+DOR-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+DOR-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+DOR-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.001
+DOR-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0011
+DOR-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0047
+DOR-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0039
+DOR-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0036
+DOR-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+DOR-UPD-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0053
+DOR-UPD-SPA-A-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0036
+DOR-UPD-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0036
+DOR-UPD-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0013
+DOR-UPD-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+DOR-UPD-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+DOR-UPD-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0123
+DOR-UPD-SPA-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0045
+DOR-UPD-SPA-R-001,code + text view,0,0.9621,1.0,1.0,0.9874,0.0068
+DOR-UPD-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0045
+DOR-UPD-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0081
+DOR-UPD-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0028
+DOR-UPD-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0034
+DOR-UPD-TOP-A-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0015
+DOR-UPD-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0079
+DOR-UPD-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0016
+DOR-UPD-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+DOR-UPD-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0017
+DOR-UPD-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0088
+DOR-UPD-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.005
+DOR-UPD-TOP-R-001,code + text view,0,0.3432,1.0,1.0,0.7811,0.0075
+DOR-UPD-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0098
+DOR-UPD-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0055
+DOR-UPD-TOP-R-001,direct + graph,0,0.0,0.0,0.0,0.0,0.0039
+REL-CRE-DOOR-1c98aa-2,code,0,,,,0.0,0.0152
+REL-CRE-DOOR-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0159
+REL-CRE-DOOR-1c98aa-2,code + text view,1,,,,1.0,0.0237
+REL-CRE-DOOR-1c98aa-2,direct,1,,,,1.0,0.0104
+REL-CRE-DOOR-1c98aa-2,"direct, no feedback",1,,,,1.0,0.0109
+REL-CRE-DOOR-1c98aa-2,direct + graph,1,,,,1.0,0.0141
+REL-CRE-DOOR-1c98aa-3,code,0,,,,0.0,0.0154
+REL-CRE-DOOR-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0148
+REL-CRE-DOOR-1c98aa-3,code + text view,1,,,,1.0,0.0234
+REL-CRE-DOOR-1c98aa-3,direct,1,,,,1.0,0.0115
+REL-CRE-DOOR-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0108
+REL-CRE-DOOR-1c98aa-3,direct + graph,1,,,,1.0,0.0142
+REL-CRE-DOOR-1c98aa-4,code,1,,,,1.0,0.0083
+REL-CRE-DOOR-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0109
+REL-CRE-DOOR-1c98aa-4,code + text view,1,,,,1.0,0.0305
+REL-CRE-DOOR-1c98aa-4,direct,1,,,,1.0,0.0067
+REL-CRE-DOOR-1c98aa-4,"direct, no feedback",0,,,,0.0,0.0151
+REL-CRE-DOOR-1c98aa-4,direct + graph,1,,,,1.0,0.0131
+REL-CRE-DOOR-3ca337-1,code,0,,,,0.0,0.0135
+REL-CRE-DOOR-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0119
+REL-CRE-DOOR-3ca337-1,code + text view,1,,,,1.0,0.0172
+REL-CRE-DOOR-3ca337-1,direct,1,,,,1.0,0.0034
+REL-CRE-DOOR-3ca337-1,"direct, no feedback",1,,,,1.0,0.0073
+REL-CRE-DOOR-3ca337-1,direct + graph,1,,,,1.0,0.0068
+REL-CRE-DOOR-3ca337-2,code,1,,,,1.0,0.008
+REL-CRE-DOOR-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0124
+REL-CRE-DOOR-3ca337-2,code + text view,0,,,,0.0,0.0252
+REL-CRE-DOOR-3ca337-2,direct,1,,,,1.0,0.0045
+REL-CRE-DOOR-3ca337-2,"direct, no feedback",1,,,,1.0,0.0066
+REL-CRE-DOOR-3ca337-2,direct + graph,1,,,,1.0,0.0087
+REL-CRE-DOOR-3ca337-3,code,1,,,,1.0,0.0126
+REL-CRE-DOOR-3ca337-3,"code, minimal prompt",1,,,,1.0,0.0096
+REL-CRE-DOOR-3ca337-3,code + text view,1,,,,1.0,0.0155
+REL-CRE-DOOR-3ca337-3,direct,1,,,,1.0,0.0032
+REL-CRE-DOOR-3ca337-3,"direct, no feedback",1,,,,1.0,0.003
+REL-CRE-DOOR-3ca337-3,direct + graph,1,,,,1.0,0.007
+REL-CRE-DOOR-3ca337-4,code,1,,,,1.0,0.0094
+REL-CRE-DOOR-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0076
+REL-CRE-DOOR-3ca337-4,code + text view,0,,,,0.0,0.0141
+REL-CRE-DOOR-3ca337-4,direct,1,,,,1.0,0.0034
+REL-CRE-DOOR-3ca337-4,"direct, no feedback",1,,,,1.0,0.0053
+REL-CRE-DOOR-3ca337-4,direct + graph,1,,,,1.0,0.0041
+REL-CRE-DOOR-3d3be0-2,code,1,,,,1.0,0.0091
+REL-CRE-DOOR-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0091
+REL-CRE-DOOR-3d3be0-2,code + text view,0,,,,0.0,0.0197
+REL-CRE-DOOR-3d3be0-2,direct,1,,,,1.0,0.0075
+REL-CRE-DOOR-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0071
+REL-CRE-DOOR-3d3be0-2,direct + graph,1,,,,1.0,0.0077
+REL-CRE-DOOR-3d3be0-3,code,1,,,,1.0,0.01
+REL-CRE-DOOR-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0113
+REL-CRE-DOOR-3d3be0-3,code + text view,0,,,,0.0,0.02
+REL-CRE-DOOR-3d3be0-3,direct,1,,,,1.0,0.0057
+REL-CRE-DOOR-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0075
+REL-CRE-DOOR-3d3be0-3,direct + graph,1,,,,1.0,0.0087
+REL-CRE-DOOR-3d3be0-4,code,1,,,,1.0,0.0162
+REL-CRE-DOOR-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0108
+REL-CRE-DOOR-3d3be0-4,code + text view,0,,,,0.0,0.0195
+REL-CRE-DOOR-3d3be0-4,direct,1,,,,1.0,0.0055
+REL-CRE-DOOR-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0074
+REL-CRE-DOOR-3d3be0-4,direct + graph,1,,,,1.0,0.0077
+REL-CRE-DOOR-9d81a2-1,code,1,,,,1.0,0.0099
+REL-CRE-DOOR-9d81a2-1,"code, minimal prompt",0,,,,0.0,0.0131
+REL-CRE-DOOR-9d81a2-1,code + text view,1,,,,1.0,0.0368
+REL-CRE-DOOR-9d81a2-1,direct,1,,,,1.0,0.0094
+REL-CRE-DOOR-9d81a2-1,"direct, no feedback",0,,,,0.0,0.008
+REL-CRE-DOOR-9d81a2-1,direct + graph,1,,,,1.0,0.0428
+REL-CRE-DOOR-9d81a2-3,code,1,,,,1.0,0.0101
+REL-CRE-DOOR-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0084
+REL-CRE-DOOR-9d81a2-3,code + text view,1,,,,1.0,0.0101
+REL-CRE-DOOR-9d81a2-3,direct,1,,,,1.0,0.0036
+REL-CRE-DOOR-9d81a2-3,"direct, no feedback",1,,,,1.0,0.0037
+REL-CRE-DOOR-9d81a2-3,direct + graph,1,,,,1.0,0.004
+REL-CRE-DOOR-9d81a2-4,code,1,,,,1.0,0.0109
+REL-CRE-DOOR-9d81a2-4,"code, minimal prompt",1,,,,1.0,0.0109
+REL-CRE-DOOR-9d81a2-4,code + text view,0,,,,0.0,0.0309
+REL-CRE-DOOR-9d81a2-4,direct,1,,,,1.0,0.0115
+REL-CRE-DOOR-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0916
+REL-CRE-DOOR-9d81a2-4,direct + graph,1,,,,1.0,0.0114
+REL-CRE-WIN-1c98aa-1,code,1,,,,1.0,0.0128
+REL-CRE-WIN-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0088
+REL-CRE-WIN-1c98aa-1,code + text view,1,,,,1.0,0.0152
+REL-CRE-WIN-1c98aa-1,direct,1,,,,1.0,0.0029
+REL-CRE-WIN-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0029
+REL-CRE-WIN-1c98aa-1,direct + graph,1,,,,1.0,0.0026
+REL-CRE-WIN-1c98aa-2,code,1,,,,1.0,0.0093
+REL-CRE-WIN-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.014
+REL-CRE-WIN-1c98aa-2,code + text view,1,,,,1.0,0.0155
+REL-CRE-WIN-1c98aa-2,direct,1,,,,1.0,0.0029
+REL-CRE-WIN-1c98aa-2,"direct, no feedback",1,,,,1.0,0.003
+REL-CRE-WIN-1c98aa-2,direct + graph,1,,,,1.0,0.0027
+REL-CRE-WIN-1c98aa-4,code,1,,,,1.0,0.0118
+REL-CRE-WIN-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0073
+REL-CRE-WIN-1c98aa-4,code + text view,1,,,,1.0,0.0157
+REL-CRE-WIN-1c98aa-4,direct,1,,,,1.0,0.002
+REL-CRE-WIN-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0044
+REL-CRE-WIN-1c98aa-4,direct + graph,1,,,,1.0,0.0025
+REL-CRE-WIN-3ca337-1,code,0,,,,0.0,0.0224
+REL-CRE-WIN-3ca337-1,"code, minimal prompt",1,,,,1.0,0.014
+REL-CRE-WIN-3ca337-1,code + text view,1,,,,1.0,0.0232
+REL-CRE-WIN-3ca337-1,direct,1,,,,1.0,0.0093
+REL-CRE-WIN-3ca337-1,"direct, no feedback",1,,,,1.0,0.0056
+REL-CRE-WIN-3ca337-1,direct + graph,1,,,,1.0,0.0058
+REL-CRE-WIN-3ca337-2,code,1,,,,1.0,0.0128
+REL-CRE-WIN-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0117
+REL-CRE-WIN-3ca337-2,code + text view,1,,,,1.0,0.0223
+REL-CRE-WIN-3ca337-2,direct,1,,,,1.0,0.0034
+REL-CRE-WIN-3ca337-2,"direct, no feedback",1,,,,1.0,0.0058
+REL-CRE-WIN-3ca337-2,direct + graph,1,,,,1.0,0.0073
+REL-CRE-WIN-3ca337-3,code,1,,,,1.0,0.0095
+REL-CRE-WIN-3ca337-3,"code, minimal prompt",1,,,,1.0,0.0094
+REL-CRE-WIN-3ca337-3,code + text view,1,,,,1.0,0.0162
+REL-CRE-WIN-3ca337-3,direct,1,,,,1.0,0.0068
+REL-CRE-WIN-3ca337-3,"direct, no feedback",1,,,,1.0,0.0055
+REL-CRE-WIN-3ca337-3,direct + graph,1,,,,1.0,0.007
+REL-CRE-WIN-3ca337-4,code,1,,,,1.0,0.0143
+REL-CRE-WIN-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0234
+REL-CRE-WIN-3ca337-4,code + text view,1,,,,1.0,0.0176
+REL-CRE-WIN-3ca337-4,direct,1,,,,1.0,0.0046
+REL-CRE-WIN-3ca337-4,"direct, no feedback",1,,,,1.0,0.0069
+REL-CRE-WIN-3ca337-4,direct + graph,1,,,,1.0,0.0058
+REL-CRE-WIN-3d3be0-1,code,0,,,,0.0,0.009
+REL-CRE-WIN-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0146
+REL-CRE-WIN-3d3be0-1,code + text view,1,,,,1.0,0.0236
+REL-CRE-WIN-3d3be0-1,direct,0,,,,0.0,0.0079
+REL-CRE-WIN-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0087
+REL-CRE-WIN-3d3be0-1,direct + graph,1,,,,1.0,0.0071
+REL-CRE-WIN-3d3be0-3,code,1,,,,1.0,0.0115
+REL-CRE-WIN-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0153
+REL-CRE-WIN-3d3be0-3,code + text view,1,,,,1.0,0.0228
+REL-CRE-WIN-3d3be0-3,direct,1,,,,1.0,0.0056
+REL-CRE-WIN-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0071
+REL-CRE-WIN-3d3be0-3,direct + graph,1,,,,1.0,0.0079
+REL-CRE-WIN-3d3be0-4,code,1,,,,1.0,0.0139
+REL-CRE-WIN-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.01
+REL-CRE-WIN-3d3be0-4,code + text view,1,,,,1.0,0.0177
+REL-CRE-WIN-3d3be0-4,direct,1,,,,1.0,0.0085
+REL-CRE-WIN-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0083
+REL-CRE-WIN-3d3be0-4,direct + graph,1,,,,1.0,0.0079
+REL-CRE-WIN-9d81a2-1,code,0,,,,0.0,0.0088
+REL-CRE-WIN-9d81a2-1,"code, minimal prompt",0,,,,0.0,0.0178
+REL-CRE-WIN-9d81a2-1,code + text view,1,,,,1.0,0.0152
+REL-CRE-WIN-9d81a2-1,direct,1,,,,1.0,0.0038
+REL-CRE-WIN-9d81a2-1,"direct, no feedback",1,,,,1.0,0.0037
+REL-CRE-WIN-9d81a2-1,direct + graph,1,,,,1.0,0.005
+REL-CRE-WIN-9d81a2-2,code,1,,,,1.0,0.0132
+REL-CRE-WIN-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0092
+REL-CRE-WIN-9d81a2-2,code + text view,1,,,,1.0,0.0289
+REL-CRE-WIN-9d81a2-2,direct,1,,,,1.0,0.0076
+REL-CRE-WIN-9d81a2-2,"direct, no feedback",1,,,,1.0,0.0096
+REL-CRE-WIN-9d81a2-2,direct + graph,1,,,,1.0,0.0042
+REL-DEL-DOOR-1c98aa-1,code,1,,,,1.0,0.0033
+REL-DEL-DOOR-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0028
+REL-DEL-DOOR-1c98aa-1,code + text view,1,,,,1.0,0.0082
+REL-DEL-DOOR-1c98aa-1,direct,1,,,,1.0,0.0068
+REL-DEL-DOOR-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0062
+REL-DEL-DOOR-1c98aa-1,direct + graph,1,,,,1.0,0.0089
+REL-DEL-DOOR-1c98aa-2,code,1,,,,1.0,0.0027
+REL-DEL-DOOR-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0026
+REL-DEL-DOOR-1c98aa-2,code + text view,1,,,,1.0,0.0063
+REL-DEL-DOOR-1c98aa-2,direct,1,,,,1.0,0.0045
+REL-DEL-DOOR-1c98aa-2,"direct, no feedback",1,,,,1.0,0.0062
+REL-DEL-DOOR-1c98aa-2,direct + graph,1,,,,1.0,0.0058
+REL-DEL-DOOR-1c98aa-3,code,1,,,,1.0,0.0025
+REL-DEL-DOOR-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0032
+REL-DEL-DOOR-1c98aa-3,code + text view,0,,,,0.0,0.0034
+REL-DEL-DOOR-1c98aa-3,direct,1,,,,1.0,0.0017
+REL-DEL-DOOR-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0019
+REL-DEL-DOOR-1c98aa-3,direct + graph,1,,,,1.0,0.0021
+REL-DEL-DOOR-1c98aa-4,code,1,,,,1.0,0.0026
+REL-DEL-DOOR-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0019
+REL-DEL-DOOR-1c98aa-4,code + text view,1,,,,1.0,0.0131
+REL-DEL-DOOR-1c98aa-4,direct,1,,,,1.0,0.008
+REL-DEL-DOOR-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0101
+REL-DEL-DOOR-1c98aa-4,direct + graph,1,,,,1.0,0.0128
+REL-DEL-DOOR-3ca337-2,code,1,,,,1.0,0.0024
+REL-DEL-DOOR-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0022
+REL-DEL-DOOR-3ca337-2,code + text view,1,,,,1.0,0.0062
+REL-DEL-DOOR-3ca337-2,direct,1,,,,1.0,0.0031
+REL-DEL-DOOR-3ca337-2,"direct, no feedback",1,,,,1.0,0.0091
+REL-DEL-DOOR-3ca337-2,direct + graph,1,,,,1.0,0.0039
+REL-DEL-DOOR-3ca337-3,code,1,,,,1.0,0.003
+REL-DEL-DOOR-3ca337-3,"code, minimal prompt",1,,,,1.0,0.0018
+REL-DEL-DOOR-3ca337-3,code + text view,1,,,,1.0,0.0047
+REL-DEL-DOOR-3ca337-3,direct,1,,,,1.0,0.0044
+REL-DEL-DOOR-3ca337-3,"direct, no feedback",1,,,,1.0,0.0029
+REL-DEL-DOOR-3ca337-3,direct + graph,1,,,,1.0,0.0035
+REL-DEL-DOOR-3ca337-4,code,1,,,,1.0,0.0038
+REL-DEL-DOOR-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0029
+REL-DEL-DOOR-3ca337-4,code + text view,1,,,,1.0,0.0096
+REL-DEL-DOOR-3ca337-4,direct,1,,,,1.0,0.0046
+REL-DEL-DOOR-3ca337-4,"direct, no feedback",1,,,,1.0,0.0048
+REL-DEL-DOOR-3ca337-4,direct + graph,1,,,,1.0,0.0058
+REL-DEL-DOOR-3d3be0-1,code,1,,,,1.0,0.0024
+REL-DEL-DOOR-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0022
+REL-DEL-DOOR-3d3be0-1,code + text view,1,,,,1.0,0.0099
+REL-DEL-DOOR-3d3be0-1,direct,1,,,,1.0,0.0074
+REL-DEL-DOOR-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0081
+REL-DEL-DOOR-3d3be0-1,direct + graph,1,,,,1.0,0.0075
+REL-DEL-DOOR-3d3be0-2,code,1,,,,1.0,0.0039
+REL-DEL-DOOR-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0036
+REL-DEL-DOOR-3d3be0-2,code + text view,1,,,,1.0,0.0069
+REL-DEL-DOOR-3d3be0-2,direct,1,,,,1.0,0.0055
+REL-DEL-DOOR-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0055
+REL-DEL-DOOR-3d3be0-2,direct + graph,1,,,,1.0,0.0074
+REL-DEL-DOOR-3d3be0-4,code,1,,,,1.0,0.0022
+REL-DEL-DOOR-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.003
+REL-DEL-DOOR-3d3be0-4,code + text view,1,,,,1.0,0.0088
+REL-DEL-DOOR-3d3be0-4,direct,1,,,,1.0,0.0054
+REL-DEL-DOOR-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0054
+REL-DEL-DOOR-3d3be0-4,direct + graph,1,,,,1.0,0.0075
+REL-DEL-DOOR-9d81a2-4,code,0,,,,0.0,0.0051
+REL-DEL-DOOR-9d81a2-4,"code, minimal prompt",0,,,,0.0,0.0031
+REL-DEL-DOOR-9d81a2-4,code + text view,1,,,,1.0,0.0146
+REL-DEL-DOOR-9d81a2-4,direct,1,,,,1.0,0.0112
+REL-DEL-DOOR-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0092
+REL-DEL-DOOR-9d81a2-4,direct + graph,1,,,,1.0,0.0116
+REL-DEL-WIN-1c98aa-1,code,1,,,,1.0,0.0036
+REL-DEL-WIN-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0023
+REL-DEL-WIN-1c98aa-1,code + text view,1,,,,1.0,0.0136
+REL-DEL-WIN-1c98aa-1,direct,1,,,,1.0,0.01
+REL-DEL-WIN-1c98aa-1,"direct, no feedback",1,,,,1.0,0.01
+REL-DEL-WIN-1c98aa-1,direct + graph,1,,,,1.0,0.0128
+REL-DEL-WIN-1c98aa-2,code,1,,,,1.0,0.0024
+REL-DEL-WIN-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0034
+REL-DEL-WIN-1c98aa-2,code + text view,1,,,,1.0,0.0148
+REL-DEL-WIN-1c98aa-2,direct,1,,,,1.0,0.0046
+REL-DEL-WIN-1c98aa-2,"direct, no feedback",1,,,,1.0,0.0084
+REL-DEL-WIN-1c98aa-2,direct + graph,1,,,,1.0,0.0088
+REL-DEL-WIN-1c98aa-3,code,1,,,,1.0,0.0021
+REL-DEL-WIN-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0028
+REL-DEL-WIN-1c98aa-3,code + text view,1,,,,1.0,0.0159
+REL-DEL-WIN-1c98aa-3,direct,1,,,,1.0,0.0089
+REL-DEL-WIN-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0097
+REL-DEL-WIN-1c98aa-3,direct + graph,1,,,,1.0,0.0128
+REL-DEL-WIN-1c98aa-4,code,1,,,,1.0,0.003
+REL-DEL-WIN-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0031
+REL-DEL-WIN-1c98aa-4,code + text view,1,,,,1.0,0.0145
+REL-DEL-WIN-1c98aa-4,direct,1,,,,1.0,0.0098
+REL-DEL-WIN-1c98aa-4,"direct, no feedback",1,,,,1.0,0.009
+REL-DEL-WIN-1c98aa-4,direct + graph,1,,,,1.0,0.0127
+REL-DEL-WIN-3d3be0-2,code,1,,,,1.0,0.0032
+REL-DEL-WIN-3d3be0-2,"code, minimal prompt",0,,,,0.0,0.0023
+REL-DEL-WIN-3d3be0-2,code + text view,1,,,,1.0,0.0081
+REL-DEL-WIN-3d3be0-2,direct,1,,,,1.0,0.0057
+REL-DEL-WIN-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0051
+REL-DEL-WIN-3d3be0-2,direct + graph,1,,,,1.0,0.0075
+REL-DEL-WIN-3d3be0-3,code,1,,,,1.0,0.0019
+REL-DEL-WIN-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0028
+REL-DEL-WIN-3d3be0-3,code + text view,1,,,,1.0,0.008
+REL-DEL-WIN-3d3be0-3,direct,1,,,,1.0,0.0062
+REL-DEL-WIN-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0057
+REL-DEL-WIN-3d3be0-3,direct + graph,1,,,,1.0,0.0076
+REL-DEL-WIN-3d3be0-4,code,1,,,,1.0,0.0027
+REL-DEL-WIN-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0022
+REL-DEL-WIN-3d3be0-4,code + text view,1,,,,1.0,0.0091
+REL-DEL-WIN-3d3be0-4,direct,1,,,,1.0,0.0057
+REL-DEL-WIN-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0051
+REL-DEL-WIN-3d3be0-4,direct + graph,1,,,,1.0,0.0076
+REL-DEL-WIN-9d81a2-1,code,1,,,,1.0,0.003
+REL-DEL-WIN-9d81a2-1,"code, minimal prompt",1,,,,1.0,0.0033
+REL-DEL-WIN-9d81a2-1,code + text view,1,,,,1.0,0.0166
+REL-DEL-WIN-9d81a2-1,direct,0,,,,0.0,0.0098
+REL-DEL-WIN-9d81a2-1,"direct, no feedback",0,,,,0.0,0.0048
+REL-DEL-WIN-9d81a2-1,direct + graph,1,,,,1.0,0.0115
+REL-DEL-WIN-9d81a2-2,code,1,,,,1.0,0.0025
+REL-DEL-WIN-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0025
+REL-DEL-WIN-9d81a2-2,code + text view,1,,,,1.0,0.0153
+REL-DEL-WIN-9d81a2-2,direct,1,,,,1.0,0.0094
+REL-DEL-WIN-9d81a2-2,"direct, no feedback",1,,,,1.0,0.0087
+REL-DEL-WIN-9d81a2-2,direct + graph,1,,,,1.0,0.0111
+REL-DEL-WIN-9d81a2-3,code,1,,,,1.0,0.0026
+REL-DEL-WIN-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0022
+REL-DEL-WIN-9d81a2-3,code + text view,1,,,,1.0,0.0148
+REL-DEL-WIN-9d81a2-3,direct,1,,,,1.0,0.0098
+REL-DEL-WIN-9d81a2-3,"direct, no feedback",0,,,,0.0,0.0088
+REL-DEL-WIN-9d81a2-3,direct + graph,1,,,,1.0,0.0112
+REL-DEL-WIN-9d81a2-4,code,1,,,,1.0,0.0019
+REL-DEL-WIN-9d81a2-4,"code, minimal prompt",1,,,,1.0,0.0021
+REL-DEL-WIN-9d81a2-4,code + text view,0,,,,0.0,0.0097
+REL-DEL-WIN-9d81a2-4,direct,0,,,,0.0,0.0069
+REL-DEL-WIN-9d81a2-4,"direct, no feedback",0,,,,0.0,0.0062
+REL-DEL-WIN-9d81a2-4,direct + graph,0,,,,0.0,0.007
+REL-LONG-COND-1c98aa-1,code,0,,,,0.0,0.0192
+REL-LONG-COND-1c98aa-1,"code, minimal prompt",0,,,,0.0,0.0115
+REL-LONG-COND-1c98aa-1,code + text view,0,,,,0.0,0.0346
+REL-LONG-COND-1c98aa-1,direct,1,,,,1.0,0.0105
+REL-LONG-COND-1c98aa-1,"direct, no feedback",0,,,,0.0,0.118
+REL-LONG-COND-1c98aa-1,direct + graph,1,,,,1.0,0.0138
+REL-LONG-COND-1c98aa-2,code,0,,,,0.0,0.0142
+REL-LONG-COND-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.015
+REL-LONG-COND-1c98aa-2,code + text view,0,,,,0.0,0.0748
+REL-LONG-COND-1c98aa-2,direct,1,,,,1.0,0.0151
+REL-LONG-COND-1c98aa-2,"direct, no feedback",0,,,,0.0,0.0152
+REL-LONG-COND-1c98aa-2,direct + graph,1,,,,1.0,0.0116
+REL-LONG-COND-3d3be0-1,code,0,,,,0.0,0.0171
+REL-LONG-COND-3d3be0-1,"code, minimal prompt",0,,,,0.0,0.0113
+REL-LONG-COND-3d3be0-1,code + text view,0,,,,0.0,0.0339
+REL-LONG-COND-3d3be0-1,direct,0,,,,0.0,0.0089
+REL-LONG-COND-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0071
+REL-LONG-COND-3d3be0-1,direct + graph,1,,,,1.0,0.0096
+REL-LONG-RENO-1c98aa-1,code,0,,,,0.0,0.0199
+REL-LONG-RENO-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0143
+REL-LONG-RENO-1c98aa-1,code + text view,0,,,,0.0,0.0342
+REL-LONG-RENO-1c98aa-1,direct,1,,,,1.0,0.0104
+REL-LONG-RENO-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0164
+REL-LONG-RENO-1c98aa-1,direct + graph,1,,,,1.0,0.0108
+REL-LONG-RENO-3ca337-1,code,1,,,,1.0,0.0153
+REL-LONG-RENO-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0128
+REL-LONG-RENO-3ca337-1,code + text view,1,,,,1.0,0.0212
+REL-LONG-RENO-3ca337-1,direct,1,,,,1.0,0.0087
+REL-LONG-RENO-3ca337-1,"direct, no feedback",1,,,,1.0,0.0083
+REL-LONG-RENO-3ca337-1,direct + graph,1,,,,1.0,0.0051
+REL-LONG-RENO-3d3be0-1,code,0,,,,0.0,0.0205
+REL-LONG-RENO-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.014
+REL-LONG-RENO-3d3be0-1,code + text view,1,,,,1.0,0.0255
+REL-LONG-RENO-3d3be0-1,direct,1,,,,1.0,0.0101
+REL-LONG-RENO-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0122
+REL-LONG-RENO-3d3be0-1,direct + graph,1,,,,1.0,0.0185
+REL-LONG-RENO-3d3be0-2,code,1,,,,1.0,0.0172
+REL-LONG-RENO-3d3be0-2,"code, minimal prompt",0,,,,0.0,0.022
+REL-LONG-RENO-3d3be0-2,code + text view,0,,,,0.0,0.0117
+REL-LONG-RENO-3d3be0-2,direct,0,,,,0.0,0.0122
+REL-LONG-RENO-3d3be0-2,"direct, no feedback",0,,,,0.0,0.0164
+REL-LONG-RENO-3d3be0-2,direct + graph,0,,,,0.0,0.0108
+REL-MUL-DOORPROP-1c98aa-1,code,0,,,,0.0,0.014
+REL-MUL-DOORPROP-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0183
+REL-MUL-DOORPROP-1c98aa-1,code + text view,0,,,,0.0,0.032
+REL-MUL-DOORPROP-1c98aa-1,direct,1,,,,1.0,0.0113
+REL-MUL-DOORPROP-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0286
+REL-MUL-DOORPROP-1c98aa-1,direct + graph,1,,,,1.0,0.0607
+REL-MUL-DOORPROP-1c98aa-2,code,0,,,,0.0,0.0159
+REL-MUL-DOORPROP-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0145
+REL-MUL-DOORPROP-1c98aa-2,code + text view,1,,,,1.0,0.0308
+REL-MUL-DOORPROP-1c98aa-2,direct,1,,,,1.0,0.0111
+REL-MUL-DOORPROP-1c98aa-2,"direct, no feedback",0,,,,0.0,0.1553
+REL-MUL-DOORPROP-1c98aa-2,direct + graph,1,,,,1.0,0.0146
+REL-MUL-DOORPROP-1c98aa-3,code,0,,,,0.0,0.0175
+REL-MUL-DOORPROP-1c98aa-3,"code, minimal prompt",0,,,,0.0,0.011
+REL-MUL-DOORPROP-1c98aa-3,code + text view,1,,,,1.0,0.0287
+REL-MUL-DOORPROP-1c98aa-3,direct,1,,,,1.0,0.0321
+REL-MUL-DOORPROP-1c98aa-3,"direct, no feedback",0,,,,0.0,0.1512
+REL-MUL-DOORPROP-1c98aa-3,direct + graph,1,,,,1.0,0.0118
+REL-MUL-DOORPROP-1c98aa-4,code,0,,,,0.0,0.0159
+REL-MUL-DOORPROP-1c98aa-4,"code, minimal prompt",0,,,,0.0,0.0085
+REL-MUL-DOORPROP-1c98aa-4,code + text view,0,,,,0.0,0.0324
+REL-MUL-DOORPROP-1c98aa-4,direct,1,,,,1.0,0.0113
+REL-MUL-DOORPROP-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0142
+REL-MUL-DOORPROP-1c98aa-4,direct + graph,1,,,,1.0,0.0406
+REL-MUL-DOORPROP-3ca337-1,code,1,,,,1.0,0.0146
+REL-MUL-DOORPROP-3ca337-1,"code, minimal prompt",1,,,,1.0,0.01
+REL-MUL-DOORPROP-3ca337-1,code + text view,0,,,,0.0,0.0244
+REL-MUL-DOORPROP-3ca337-1,direct,1,,,,1.0,0.0077
+REL-MUL-DOORPROP-3ca337-1,"direct, no feedback",1,,,,1.0,0.0158
+REL-MUL-DOORPROP-3ca337-1,direct + graph,1,,,,1.0,0.0076
+REL-MUL-DOORPROP-3ca337-2,code,0,,,,0.0,0.0157
+REL-MUL-DOORPROP-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0131
+REL-MUL-DOORPROP-3ca337-2,code + text view,1,,,,1.0,0.0181
+REL-MUL-DOORPROP-3ca337-2,direct,1,,,,1.0,0.0072
+REL-MUL-DOORPROP-3ca337-2,"direct, no feedback",1,,,,1.0,0.0073
+REL-MUL-DOORPROP-3ca337-2,direct + graph,1,,,,1.0,0.0107
+REL-MUL-DOORPROP-3ca337-3,code,0,,,,0.0,0.011
+REL-MUL-DOORPROP-3ca337-3,"code, minimal prompt",1,,,,1.0,0.0087
+REL-MUL-DOORPROP-3ca337-3,code + text view,1,,,,1.0,0.0262
+REL-MUL-DOORPROP-3ca337-3,direct,1,,,,1.0,0.0081
+REL-MUL-DOORPROP-3ca337-3,"direct, no feedback",1,,,,1.0,0.01
+REL-MUL-DOORPROP-3ca337-3,direct + graph,1,,,,1.0,0.0113
+REL-MUL-DOORPROP-3ca337-4,code,0,,,,0.0,0.0135
+REL-MUL-DOORPROP-3ca337-4,"code, minimal prompt",0,,,,0.0,0.0102
+REL-MUL-DOORPROP-3ca337-4,code + text view,0,,,,0.0,0.0215
+REL-MUL-DOORPROP-3ca337-4,direct,1,,,,1.0,0.0082
+REL-MUL-DOORPROP-3ca337-4,"direct, no feedback",1,,,,1.0,0.0087
+REL-MUL-DOORPROP-3ca337-4,direct + graph,1,,,,1.0,0.0076
+REL-MUL-DOORPROP-3d3be0-1,code,0,,,,0.0,0.0151
+REL-MUL-DOORPROP-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0087
+REL-MUL-DOORPROP-3d3be0-1,code + text view,1,,,,1.0,0.023
+REL-MUL-DOORPROP-3d3be0-1,direct,1,,,,1.0,0.0062
+REL-MUL-DOORPROP-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0087
+REL-MUL-DOORPROP-3d3be0-1,direct + graph,1,,,,1.0,0.0084
+REL-MUL-DOORPROP-3d3be0-2,code,0,,,,0.0,0.0105
+REL-MUL-DOORPROP-3d3be0-2,"code, minimal prompt",0,,,,0.0,0.0079
+REL-MUL-DOORPROP-3d3be0-2,code + text view,0,,,,0.0,0.0199
+REL-MUL-DOORPROP-3d3be0-2,direct,1,,,,1.0,0.0125
+REL-MUL-DOORPROP-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0059
+REL-MUL-DOORPROP-3d3be0-2,direct + graph,1,,,,1.0,0.0115
+REL-MUL-DOORPROP-3d3be0-3,code,1,,,,1.0,0.0132
+REL-MUL-DOORPROP-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0081
+REL-MUL-DOORPROP-3d3be0-3,code + text view,1,,,,1.0,0.0186
+REL-MUL-DOORPROP-3d3be0-3,direct,1,,,,1.0,0.0063
+REL-MUL-DOORPROP-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0094
+REL-MUL-DOORPROP-3d3be0-3,direct + graph,1,,,,1.0,0.0155
+REL-MUL-DOORPROP-9d81a2-2,code,0,,,,0.0,0.0165
+REL-MUL-DOORPROP-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0099
+REL-MUL-DOORPROP-9d81a2-2,code + text view,0,,,,0.0,0.0767
+REL-MUL-DOORPROP-9d81a2-2,direct,1,,,,1.0,0.0587
+REL-MUL-DOORPROP-9d81a2-2,"direct, no feedback",0,,,,0.0,0.1141
+REL-MUL-DOORPROP-9d81a2-2,direct + graph,0,,,,0.0,0.0092
+REL-MUL-DOORPROP-9d81a2-3,code,1,,,,1.0,0.0159
+REL-MUL-DOORPROP-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0126
+REL-MUL-DOORPROP-9d81a2-3,code + text view,1,,,,1.0,0.0296
+REL-MUL-DOORPROP-9d81a2-3,direct,0,,,,0.0,0.0049
+REL-MUL-DOORPROP-9d81a2-3,"direct, no feedback",0,,,,0.0,0.051
+REL-MUL-DOORPROP-9d81a2-3,direct + graph,1,,,,1.0,0.0117
+REL-MUL-DOORPROP-9d81a2-4,code,1,,,,1.0,0.0144
+REL-MUL-DOORPROP-9d81a2-4,"code, minimal prompt",0,,,,0.0,0.0106
+REL-MUL-DOORPROP-9d81a2-4,code + text view,1,,,,1.0,0.0386
+REL-MUL-DOORPROP-9d81a2-4,direct,1,,,,1.0,0.0476
+REL-MUL-DOORPROP-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0526
+REL-MUL-DOORPROP-9d81a2-4,direct + graph,1,,,,1.0,0.0596
+REL-MUL-MOVE-1c98aa-1,code,1,,,,1.0,0.0163
+REL-MUL-MOVE-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0115
+REL-MUL-MOVE-1c98aa-1,code + text view,0,,,,0.0,0.0214
+REL-MUL-MOVE-1c98aa-1,direct,1,,,,1.0,0.0077
+REL-MUL-MOVE-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0079
+REL-MUL-MOVE-1c98aa-1,direct + graph,1,,,,1.0,0.0103
+REL-MUL-MOVE-1c98aa-2,code,0,,,,0.0,0.0181
+REL-MUL-MOVE-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0069
+REL-MUL-MOVE-1c98aa-2,code + text view,0,,,,0.0,0.0341
+REL-MUL-MOVE-1c98aa-2,direct,1,,,,1.0,0.0387
+REL-MUL-MOVE-1c98aa-2,"direct, no feedback",0,,,,0.0,0.0677
+REL-MUL-MOVE-1c98aa-2,direct + graph,1,,,,1.0,0.0145
+REL-MUL-MOVE-1c98aa-3,code,0,,,,0.0,0.0154
+REL-MUL-MOVE-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0138
+REL-MUL-MOVE-1c98aa-3,code + text view,1,,,,1.0,0.03
+REL-MUL-MOVE-1c98aa-3,direct,1,,,,1.0,0.0136
+REL-MUL-MOVE-1c98aa-3,"direct, no feedback",0,,,,0.0,0.0751
+REL-MUL-MOVE-1c98aa-3,direct + graph,0,,,,0.0,0.012
+REL-MUL-MOVE-1c98aa-4,code,1,,,,1.0,0.0119
+REL-MUL-MOVE-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0154
+REL-MUL-MOVE-1c98aa-4,code + text view,0,,,,0.0,0.0225
+REL-MUL-MOVE-1c98aa-4,direct,1,,,,1.0,0.0085
+REL-MUL-MOVE-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0111
+REL-MUL-MOVE-1c98aa-4,direct + graph,1,,,,1.0,0.012
+REL-MUL-MOVE-3ca337-2,code,1,,,,1.0,0.0105
+REL-MUL-MOVE-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0118
+REL-MUL-MOVE-3ca337-2,code + text view,0,,,,0.0,0.0293
+REL-MUL-MOVE-3ca337-2,direct,1,,,,1.0,0.0074
+REL-MUL-MOVE-3ca337-2,"direct, no feedback",1,,,,1.0,0.0066
+REL-MUL-MOVE-3ca337-2,direct + graph,1,,,,1.0,0.0073
+REL-MUL-MOVE-3ca337-3,code,0,,,,0.0,0.0162
+REL-MUL-MOVE-3ca337-3,"code, minimal prompt",0,,,,0.0,0.0119
+REL-MUL-MOVE-3ca337-3,code + text view,1,,,,1.0,0.022
+REL-MUL-MOVE-3ca337-3,direct,1,,,,1.0,0.0072
+REL-MUL-MOVE-3ca337-3,"direct, no feedback",1,,,,1.0,0.0097
+REL-MUL-MOVE-3ca337-3,direct + graph,1,,,,1.0,0.0094
+REL-MUL-MOVE-3ca337-4,code,0,,,,0.0,0.0149
+REL-MUL-MOVE-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0093
+REL-MUL-MOVE-3ca337-4,code + text view,1,,,,1.0,0.0186
+REL-MUL-MOVE-3ca337-4,direct,1,,,,1.0,0.0104
+REL-MUL-MOVE-3ca337-4,"direct, no feedback",1,,,,1.0,0.0068
+REL-MUL-MOVE-3ca337-4,direct + graph,0,,,,0.0,0.0053
+REL-MUL-MOVE-3d3be0-2,code,0,,,,0.0,0.0197
+REL-MUL-MOVE-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0077
+REL-MUL-MOVE-3d3be0-2,code + text view,1,,,,1.0,0.0147
+REL-MUL-MOVE-3d3be0-2,direct,1,,,,1.0,0.0052
+REL-MUL-MOVE-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0076
+REL-MUL-MOVE-3d3be0-2,direct + graph,1,,,,1.0,0.0072
+REL-MUL-MOVE-3d3be0-3,code,1,,,,1.0,0.01
+REL-MUL-MOVE-3d3be0-3,"code, minimal prompt",0,,,,0.0,0.0114
+REL-MUL-MOVE-3d3be0-3,code + text view,1,,,,1.0,0.0161
+REL-MUL-MOVE-3d3be0-3,direct,1,,,,1.0,0.0054
+REL-MUL-MOVE-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0054
+REL-MUL-MOVE-3d3be0-3,direct + graph,1,,,,1.0,0.0105
+REL-MUL-MOVE-3d3be0-4,code,0,,,,0.0,0.0112
+REL-MUL-MOVE-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0125
+REL-MUL-MOVE-3d3be0-4,code + text view,0,,,,0.0,0.0196
+REL-MUL-MOVE-3d3be0-4,direct,1,,,,1.0,0.004
+REL-MUL-MOVE-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0064
+REL-MUL-MOVE-3d3be0-4,direct + graph,1,,,,1.0,0.0069
+REL-MUL-MOVE-9d81a2-1,code,1,,,,1.0,0.011
+REL-MUL-MOVE-9d81a2-1,"code, minimal prompt",0,,,,0.0,0.0113
+REL-MUL-MOVE-9d81a2-1,code + text view,0,,,,0.0,0.0344
+REL-MUL-MOVE-9d81a2-1,direct,1,,,,1.0,0.0448
+REL-MUL-MOVE-9d81a2-1,"direct, no feedback",1,,,,1.0,0.0366
+REL-MUL-MOVE-9d81a2-1,direct + graph,1,,,,1.0,0.0426
+REL-MUL-MOVE-9d81a2-3,code,1,,,,1.0,0.0163
+REL-MUL-MOVE-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0118
+REL-MUL-MOVE-9d81a2-3,code + text view,0,,,,0.0,0.0318
+REL-MUL-MOVE-9d81a2-3,direct,1,,,,1.0,0.0205
+REL-MUL-MOVE-9d81a2-3,"direct, no feedback",1,,,,1.0,0.0139
+REL-MUL-MOVE-9d81a2-3,direct + graph,1,,,,1.0,0.0139
+REL-MUL-THREE-3ca337-1,code,0,,,,0.0,0.0175
+REL-MUL-THREE-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0117
+REL-MUL-THREE-3ca337-1,code + text view,1,,,,1.0,0.0201
+REL-MUL-THREE-3ca337-1,direct,1,,,,1.0,0.0076
+REL-MUL-THREE-3ca337-1,"direct, no feedback",1,,,,1.0,0.0106
+REL-MUL-THREE-3ca337-1,direct + graph,1,,,,1.0,0.0076
+REL-MUL-THREE-3ca337-2,code,0,,,,0.0,0.0117
+REL-MUL-THREE-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0166
+REL-MUL-THREE-3ca337-2,code + text view,1,,,,1.0,0.0234
+REL-MUL-THREE-3ca337-2,direct,1,,,,1.0,0.0084
+REL-MUL-THREE-3ca337-2,"direct, no feedback",1,,,,1.0,0.0075
+REL-MUL-THREE-3ca337-2,direct + graph,1,,,,1.0,0.0044
+REL-MUL-THREE-3ca337-3,code,1,,,,1.0,0.0119
+REL-MUL-THREE-3ca337-3,"code, minimal prompt",1,,,,1.0,0.0156
+REL-MUL-THREE-3ca337-3,code + text view,1,,,,1.0,0.0199
+REL-MUL-THREE-3ca337-3,direct,1,,,,1.0,0.0045
+REL-MUL-THREE-3ca337-3,"direct, no feedback",0,,,,0.0,0.0749
+REL-MUL-THREE-3ca337-3,direct + graph,1,,,,1.0,0.0044
+REL-MUL-THREE-3ca337-4,code,1,,,,1.0,0.0098
+REL-MUL-THREE-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0126
+REL-MUL-THREE-3ca337-4,code + text view,1,,,,1.0,0.0201
+REL-MUL-THREE-3ca337-4,direct,1,,,,1.0,0.0084
+REL-MUL-THREE-3ca337-4,"direct, no feedback",1,,,,1.0,0.0106
+REL-MUL-THREE-3ca337-4,direct + graph,1,,,,1.0,0.0077
+REL-MUL-THREE-3d3be0-1,code,0,,,,0.0,0.0165
+REL-MUL-THREE-3d3be0-1,"code, minimal prompt",0,,,,0.0,0.0084
+REL-MUL-THREE-3d3be0-1,code + text view,0,,,,0.0,0.034
+REL-MUL-THREE-3d3be0-1,direct,0,,,,0.0,0.0089
+REL-MUL-THREE-3d3be0-1,"direct, no feedback",0,,,,0.0,0.0102
+REL-MUL-THREE-3d3be0-1,direct + graph,0,,,,0.0,0.008
+REL-MUL-THREE-3d3be0-3,code,1,,,,1.0,0.0138
+REL-MUL-THREE-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0145
+REL-MUL-THREE-3d3be0-3,code + text view,1,,,,1.0,0.0242
+REL-MUL-THREE-3d3be0-3,direct,0,,,,0.0,0.0098
+REL-MUL-THREE-3d3be0-3,"direct, no feedback",0,,,,0.0,0.0095
+REL-MUL-THREE-3d3be0-3,direct + graph,1,,,,1.0,0.0059
+REL-MUL-THREE-3d3be0-4,code,0,,,,0.0,0.013
+REL-MUL-THREE-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0153
+REL-MUL-THREE-3d3be0-4,code + text view,1,,,,1.0,0.0302
+REL-MUL-THREE-3d3be0-4,direct,0,,,,0.0,0.012
+REL-MUL-THREE-3d3be0-4,"direct, no feedback",0,,,,0.0,0.0165
+REL-MUL-THREE-3d3be0-4,direct + graph,1,,,,1.0,0.0083
+REL-MUL-WINWALL-1c98aa-1,code,1,,,,1.0,0.003
+REL-MUL-WINWALL-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.002
+REL-MUL-WINWALL-1c98aa-1,code + text view,1,,,,1.0,0.0199
+REL-MUL-WINWALL-1c98aa-1,direct,1,,,,1.0,0.0077
+REL-MUL-WINWALL-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0112
+REL-MUL-WINWALL-1c98aa-1,direct + graph,1,,,,1.0,0.0132
+REL-MUL-WINWALL-1c98aa-4,code,1,,,,1.0,0.002
+REL-MUL-WINWALL-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0022
+REL-MUL-WINWALL-1c98aa-4,code + text view,1,,,,1.0,0.0189
+REL-MUL-WINWALL-1c98aa-4,direct,1,,,,1.0,0.0106
+REL-MUL-WINWALL-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0758
+REL-MUL-WINWALL-1c98aa-4,direct + graph,1,,,,1.0,0.0138
+REL-MUL-WINWALL-3d3be0-1,code,1,,,,1.0,0.0033
+REL-MUL-WINWALL-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0027
+REL-MUL-WINWALL-3d3be0-1,code + text view,1,,,,1.0,0.0198
+REL-MUL-WINWALL-3d3be0-1,direct,0,,,,0.0,0.008
+REL-MUL-WINWALL-3d3be0-1,"direct, no feedback",0,,,,0.0,0.0115
+REL-MUL-WINWALL-3d3be0-1,direct + graph,1,,,,1.0,0.0089
+REL-MUL-WINWALL-3d3be0-2,code,1,,,,1.0,0.0046
+REL-MUL-WINWALL-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0025
+REL-MUL-WINWALL-3d3be0-2,code + text view,0,,,,0.0,0.0078
+REL-MUL-WINWALL-3d3be0-2,direct,1,,,,1.0,0.0061
+REL-MUL-WINWALL-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0082
+REL-MUL-WINWALL-3d3be0-2,direct + graph,1,,,,1.0,0.008
+REL-MUL-WINWALL-3d3be0-3,code,1,,,,1.0,0.0027
+REL-MUL-WINWALL-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0026
+REL-MUL-WINWALL-3d3be0-3,code + text view,0,,,,0.0,0.0121
+REL-MUL-WINWALL-3d3be0-3,direct,1,,,,1.0,0.0061
+REL-MUL-WINWALL-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0058
+REL-MUL-WINWALL-3d3be0-3,direct + graph,1,,,,1.0,0.0079
+REL-MUL-WINWALL-3d3be0-4,code,1,,,,1.0,0.0044
+REL-MUL-WINWALL-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.003
+REL-MUL-WINWALL-3d3be0-4,code + text view,1,,,,1.0,0.0154
+REL-MUL-WINWALL-3d3be0-4,direct,0,,,,0.0,0.0071
+REL-MUL-WINWALL-3d3be0-4,"direct, no feedback",0,,,,0.0,0.0095
+REL-MUL-WINWALL-3d3be0-4,direct + graph,1,,,,1.0,0.0081
+REL-MUL-WINWALL-9d81a2-2,code,1,,,,1.0,0.003
+REL-MUL-WINWALL-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0017
+REL-MUL-WINWALL-9d81a2-2,code + text view,1,,,,1.0,0.0222
+REL-MUL-WINWALL-9d81a2-2,direct,0,,,,0.0,0.0504
+REL-MUL-WINWALL-9d81a2-2,"direct, no feedback",0,,,,0.0,0.0069
+REL-MUL-WINWALL-9d81a2-2,direct + graph,0,,,,0.0,0.0078
+REL-MUL-WINWALL-9d81a2-3,code,0,,,,0.0,0.0024
+REL-MUL-WINWALL-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0031
+REL-MUL-WINWALL-9d81a2-3,code + text view,1,,,,1.0,0.0188
+REL-MUL-WINWALL-9d81a2-3,direct,1,,,,1.0,0.0102
+REL-MUL-WINWALL-9d81a2-3,"direct, no feedback",1,,,,1.0,0.0101
+REL-MUL-WINWALL-9d81a2-3,direct + graph,1,,,,1.0,0.0116
+REL-MUL-WINWALL-9d81a2-4,code,1,,,,1.0,0.0044
+REL-MUL-WINWALL-9d81a2-4,"code, minimal prompt",0,,,,0.0,0.0026
+REL-MUL-WINWALL-9d81a2-4,code + text view,1,,,,1.0,0.0153
+REL-MUL-WINWALL-9d81a2-4,direct,1,,,,1.0,0.01
+REL-MUL-WINWALL-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0363
+REL-MUL-WINWALL-9d81a2-4,direct + graph,1,,,,1.0,0.0114
+REL-TURN-REF-DOOR-1c98aa-1,code,0,,,,0.0,0.0173
+REL-TURN-REF-DOOR-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0112
+REL-TURN-REF-DOOR-1c98aa-1,code + text view,1,,,,1.0,0.023
+REL-TURN-REF-DOOR-1c98aa-1,direct,1,,,,1.0,0.0105
+REL-TURN-REF-DOOR-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0425
+REL-TURN-REF-DOOR-1c98aa-1,direct + graph,1,,,,1.0,0.0131
+REL-TURN-REF-DOOR-3ca337-1,code,1,,,,1.0,0.015
+REL-TURN-REF-DOOR-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0104
+REL-TURN-REF-DOOR-3ca337-1,code + text view,1,,,,1.0,0.0277
+REL-TURN-REF-DOOR-3ca337-1,direct,1,,,,1.0,0.0096
+REL-TURN-REF-DOOR-3ca337-1,"direct, no feedback",1,,,,1.0,0.01
+REL-TURN-REF-DOOR-3ca337-1,direct + graph,1,,,,1.0,0.013
+REL-TURN-REF-DOOR-3d3be0-1,code,1,,,,1.0,0.0111
+REL-TURN-REF-DOOR-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0096
+REL-TURN-REF-DOOR-3d3be0-1,code + text view,1,,,,1.0,0.0181
+REL-TURN-REF-DOOR-3d3be0-1,direct,1,,,,1.0,0.0064
+REL-TURN-REF-DOOR-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0116
+REL-TURN-REF-DOOR-3d3be0-1,direct + graph,1,,,,1.0,0.017
+REL-TURN-REF-DOOR-9d81a2-1,code,0,,,,0.0,0.0123
+REL-TURN-REF-DOOR-9d81a2-1,"code, minimal prompt",0,,,,0.0,0.0088
+REL-TURN-REF-DOOR-9d81a2-1,code + text view,0,,,,0.0,0.0343
+REL-TURN-REF-DOOR-9d81a2-1,direct,1,,,,1.0,0.0172
+REL-TURN-REF-DOOR-9d81a2-1,"direct, no feedback",1,,,,1.0,0.0446
+REL-TURN-REF-DOOR-9d81a2-1,direct + graph,1,,,,1.0,0.0835
+REL-TURN-REF-WIN-1c98aa-1,code,1,,,,1.0,0.0089
+REL-TURN-REF-WIN-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0082
+REL-TURN-REF-WIN-1c98aa-1,code + text view,1,,,,1.0,0.0252
+REL-TURN-REF-WIN-1c98aa-1,direct,1,,,,1.0,0.0073
+REL-TURN-REF-WIN-1c98aa-1,"direct, no feedback",1,,,,1.0,0.0035
+REL-TURN-REF-WIN-1c98aa-1,direct + graph,1,,,,1.0,0.0047
+REL-TURN-REF-WIN-3ca337-1,code,1,,,,1.0,0.0164
+REL-TURN-REF-WIN-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0138
+REL-TURN-REF-WIN-3ca337-1,code + text view,1,,,,1.0,0.02
+REL-TURN-REF-WIN-3ca337-1,direct,0,,,,0.0,0.0044
+REL-TURN-REF-WIN-3ca337-1,"direct, no feedback",1,,,,1.0,0.0133
+REL-TURN-REF-WIN-3ca337-1,direct + graph,1,,,,1.0,0.0104
+REL-TURN-REF-WIN-3ca337-3,code,1,,,,1.0,0.012
+REL-TURN-REF-WIN-3ca337-3,"code, minimal prompt",0,,,,0.0,0.0192
+REL-TURN-REF-WIN-3ca337-3,code + text view,1,,,,1.0,0.0208
+REL-TURN-REF-WIN-3ca337-3,direct,0,,,,0.0,0.0082
+REL-TURN-REF-WIN-3ca337-3,"direct, no feedback",1,,,,1.0,0.0072
+REL-TURN-REF-WIN-3ca337-3,direct + graph,1,,,,1.0,0.0068
+REL-TURN-REF-WIN-3d3be0-1,code,1,,,,1.0,0.015
+REL-TURN-REF-WIN-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.015
+REL-TURN-REF-WIN-3d3be0-1,code + text view,1,,,,1.0,0.0259
+REL-TURN-REF-WIN-3d3be0-1,direct,1,,,,1.0,0.0067
+REL-TURN-REF-WIN-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0096
+REL-TURN-REF-WIN-3d3be0-1,direct + graph,1,,,,1.0,0.0092
+REL-TURN-UNDO-1c98aa-1,code,1,,,,1.0,0.0156
+REL-TURN-UNDO-1c98aa-1,"code, minimal prompt",0,,,,0.0,0.0071
+REL-TURN-UNDO-1c98aa-1,code + text view,0,,,,0.0,0.0171
+REL-TURN-UNDO-1c98aa-1,direct,0,,,,0.0,0.0763
+REL-TURN-UNDO-1c98aa-1,"direct, no feedback",0,,,,0.0,0.0194
+REL-TURN-UNDO-1c98aa-1,direct + graph,1,,,,1.0,0.016
+REL-TURN-UNDO-1c98aa-2,code,1,,,,1.0,0.0216
+REL-TURN-UNDO-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0132
+REL-TURN-UNDO-1c98aa-2,code + text view,1,,,,1.0,0.0346
+REL-TURN-UNDO-1c98aa-2,direct,0,,,,0.0,0.0086
+REL-TURN-UNDO-1c98aa-2,"direct, no feedback",1,,,,1.0,0.0326
+REL-TURN-UNDO-1c98aa-2,direct + graph,1,,,,1.0,0.0108
+REL-TURN-UNDO-1c98aa-3,code,1,,,,1.0,0.0046
+REL-TURN-UNDO-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0062
+REL-TURN-UNDO-1c98aa-3,code + text view,1,,,,1.0,0.0063
+REL-TURN-UNDO-1c98aa-3,direct,1,,,,1.0,0.0194
+REL-TURN-UNDO-1c98aa-3,"direct, no feedback",1,,,,1.0,0.012
+REL-TURN-UNDO-1c98aa-3,direct + graph,1,,,,1.0,0.0177
+REL-TURN-UNDO-1c98aa-4,code,1,,,,1.0,0.0093
+REL-TURN-UNDO-1c98aa-4,"code, minimal prompt",0,,,,0.0,0.0057
+REL-TURN-UNDO-1c98aa-4,code + text view,1,,,,1.0,0.0518
+REL-TURN-UNDO-1c98aa-4,direct,1,,,,1.0,0.0133
+REL-TURN-UNDO-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0188
+REL-TURN-UNDO-1c98aa-4,direct + graph,1,,,,1.0,0.0177
+REL-TURN-UNDO-3ca337-1,code,0,,,,0.0,0.0116
+REL-TURN-UNDO-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0088
+REL-TURN-UNDO-3ca337-1,code + text view,1,,,,1.0,0.0285
+REL-TURN-UNDO-3ca337-1,direct,1,,,,1.0,0.011
+REL-TURN-UNDO-3ca337-1,"direct, no feedback",1,,,,1.0,0.0894
+REL-TURN-UNDO-3ca337-1,direct + graph,1,,,,1.0,0.0101
+REL-TURN-UNDO-3ca337-2,code,1,,,,1.0,0.0191
+REL-TURN-UNDO-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0165
+REL-TURN-UNDO-3ca337-2,code + text view,1,,,,1.0,0.0293
+REL-TURN-UNDO-3ca337-2,direct,1,,,,1.0,0.0072
+REL-TURN-UNDO-3ca337-2,"direct, no feedback",1,,,,1.0,0.007
+REL-TURN-UNDO-3ca337-2,direct + graph,1,,,,1.0,0.016
+REL-TURN-UNDO-9d81a2-1,code,0,,,,0.0,0.0179
+REL-TURN-UNDO-9d81a2-1,"code, minimal prompt",0,,,,0.0,0.0038
+REL-TURN-UNDO-9d81a2-1,code + text view,1,,,,1.0,0.0541
+REL-TURN-UNDO-9d81a2-1,direct,1,,,,1.0,0.0132
+REL-TURN-UNDO-9d81a2-1,"direct, no feedback",1,,,,1.0,0.0503
+REL-TURN-UNDO-9d81a2-1,direct + graph,1,,,,1.0,0.0151
+REL-TURN-UNDO-9d81a2-2,code,1,,,,1.0,0.0056
+REL-TURN-UNDO-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.005
+REL-TURN-UNDO-9d81a2-2,code + text view,1,,,,1.0,0.0371
+REL-TURN-UNDO-9d81a2-2,direct,1,,,,1.0,0.0148
+REL-TURN-UNDO-9d81a2-2,"direct, no feedback",1,,,,1.0,0.074
+REL-TURN-UNDO-9d81a2-2,direct + graph,1,,,,1.0,0.0169
+REL-UPD-DOOR-1c98aa-2,code,1,,,,1.0,0.0025
+REL-UPD-DOOR-1c98aa-2,"code, minimal prompt",1,,,,1.0,0.0031
+REL-UPD-DOOR-1c98aa-2,code + text view,1,,,,1.0,0.0143
+REL-UPD-DOOR-1c98aa-2,direct,1,,,,1.0,0.0109
+REL-UPD-DOOR-1c98aa-2,"direct, no feedback",1,,,,1.0,0.0419
+REL-UPD-DOOR-1c98aa-2,direct + graph,1,,,,1.0,0.0107
+REL-UPD-DOOR-1c98aa-3,code,1,,,,1.0,0.0015
+REL-UPD-DOOR-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0023
+REL-UPD-DOOR-1c98aa-3,code + text view,1,,,,1.0,0.0135
+REL-UPD-DOOR-1c98aa-3,direct,1,,,,1.0,0.0176
+REL-UPD-DOOR-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0145
+REL-UPD-DOOR-1c98aa-3,direct + graph,1,,,,1.0,0.0093
+REL-UPD-DOOR-1c98aa-4,code,1,,,,1.0,0.0016
+REL-UPD-DOOR-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0026
+REL-UPD-DOOR-1c98aa-4,code + text view,1,,,,1.0,0.0069
+REL-UPD-DOOR-1c98aa-4,direct,1,,,,1.0,0.0113
+REL-UPD-DOOR-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0146
+REL-UPD-DOOR-1c98aa-4,direct + graph,1,,,,1.0,0.013
+REL-UPD-DOOR-3ca337-2,code,1,,,,1.0,0.0016
+REL-UPD-DOOR-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0018
+REL-UPD-DOOR-3ca337-2,code + text view,1,,,,1.0,0.0093
+REL-UPD-DOOR-3ca337-2,direct,1,,,,1.0,0.0071
+REL-UPD-DOOR-3ca337-2,"direct, no feedback",1,,,,1.0,0.005
+REL-UPD-DOOR-3ca337-2,direct + graph,1,,,,1.0,0.006
+REL-UPD-DOOR-3ca337-3,code,1,,,,1.0,0.0019
+REL-UPD-DOOR-3ca337-3,"code, minimal prompt",1,,,,1.0,0.002
+REL-UPD-DOOR-3ca337-3,code + text view,0,,,,0.0,0.0073
+REL-UPD-DOOR-3ca337-3,direct,0,,,,0.0,0.0052
+REL-UPD-DOOR-3ca337-3,"direct, no feedback",0,,,,0.0,0.0044
+REL-UPD-DOOR-3ca337-3,direct + graph,0,,,,0.0,0.006
+REL-UPD-DOOR-3ca337-4,code,1,,,,1.0,0.0016
+REL-UPD-DOOR-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0019
+REL-UPD-DOOR-3ca337-4,code + text view,1,,,,1.0,0.0076
+REL-UPD-DOOR-3ca337-4,direct,1,,,,1.0,0.004
+REL-UPD-DOOR-3ca337-4,"direct, no feedback",1,,,,1.0,0.0073
+REL-UPD-DOOR-3ca337-4,direct + graph,1,,,,1.0,0.0069
+REL-UPD-DOOR-3d3be0-1,code,1,,,,1.0,0.0018
+REL-UPD-DOOR-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0019
+REL-UPD-DOOR-3d3be0-1,code + text view,1,,,,1.0,0.0088
+REL-UPD-DOOR-3d3be0-1,direct,0,,,,0.0,0.0091
+REL-UPD-DOOR-3d3be0-1,"direct, no feedback",1,,,,1.0,0.004
+REL-UPD-DOOR-3d3be0-1,direct + graph,1,,,,1.0,0.0069
+REL-UPD-DOOR-3d3be0-2,code,1,,,,1.0,0.0015
+REL-UPD-DOOR-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0023
+REL-UPD-DOOR-3d3be0-2,code + text view,1,,,,1.0,0.0078
+REL-UPD-DOOR-3d3be0-2,direct,0,,,,0.0,0.0056
+REL-UPD-DOOR-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0085
+REL-UPD-DOOR-3d3be0-2,direct + graph,1,,,,1.0,0.0077
+REL-UPD-DOOR-3d3be0-4,code,1,,,,1.0,0.0023
+REL-UPD-DOOR-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0024
+REL-UPD-DOOR-3d3be0-4,code + text view,1,,,,1.0,0.0129
+REL-UPD-DOOR-3d3be0-4,direct,1,,,,1.0,0.007
+REL-UPD-DOOR-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0062
+REL-UPD-DOOR-3d3be0-4,direct + graph,1,,,,1.0,0.008
+REL-UPD-DOOR-9d81a2-1,code,1,,,,1.0,0.0015
+REL-UPD-DOOR-9d81a2-1,"code, minimal prompt",1,,,,1.0,0.0032
+REL-UPD-DOOR-9d81a2-1,code + text view,1,,,,1.0,0.0163
+REL-UPD-DOOR-9d81a2-1,direct,1,,,,1.0,0.0116
+REL-UPD-DOOR-9d81a2-1,"direct, no feedback",1,,,,1.0,0.0114
+REL-UPD-DOOR-9d81a2-1,direct + graph,1,,,,1.0,0.0127
+REL-UPD-DOOR-9d81a2-2,code,1,,,,1.0,0.002
+REL-UPD-DOOR-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.002
+REL-UPD-DOOR-9d81a2-2,code + text view,1,,,,1.0,0.0038
+REL-UPD-DOOR-9d81a2-2,direct,1,,,,1.0,0.0095
+REL-UPD-DOOR-9d81a2-2,"direct, no feedback",1,,,,1.0,0.0102
+REL-UPD-DOOR-9d81a2-2,direct + graph,1,,,,1.0,0.0116
+REL-UPD-DOOR-9d81a2-3,code,1,,,,1.0,0.0019
+REL-UPD-DOOR-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0023
+REL-UPD-DOOR-9d81a2-3,code + text view,1,,,,1.0,0.0164
+REL-UPD-DOOR-9d81a2-3,direct,0,,,,0.0,0.0114
+REL-UPD-DOOR-9d81a2-3,"direct, no feedback",0,,,,0.0,0.0511
+REL-UPD-DOOR-9d81a2-3,direct + graph,1,,,,1.0,0.0114
+REL-UPD-DOOR-9d81a2-4,code,1,,,,1.0,0.0019
+REL-UPD-DOOR-9d81a2-4,"code, minimal prompt",1,,,,1.0,0.0021
+REL-UPD-DOOR-9d81a2-4,code + text view,1,,,,1.0,0.0151
+REL-UPD-DOOR-9d81a2-4,direct,1,,,,1.0,0.0111
+REL-UPD-DOOR-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0376
+REL-UPD-DOOR-9d81a2-4,direct + graph,1,,,,1.0,0.047
+REL-UPD-DOOR2-1c98aa-1,code,1,,,,1.0,0.0029
+REL-UPD-DOOR2-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0032
+REL-UPD-DOOR2-1c98aa-1,code + text view,1,,,,1.0,0.0167
+REL-UPD-DOOR2-1c98aa-1,direct,1,,,,1.0,0.0715
+REL-UPD-DOOR2-1c98aa-1,"direct, no feedback",0,,,,0.0,0.0501
+REL-UPD-DOOR2-1c98aa-1,direct + graph,1,,,,1.0,0.0114
+REL-UPD-DOOR2-1c98aa-3,code,1,,,,1.0,0.0029
+REL-UPD-DOOR2-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0038
+REL-UPD-DOOR2-1c98aa-3,code + text view,1,,,,1.0,0.0042
+REL-UPD-DOOR2-1c98aa-3,direct,1,,,,1.0,0.0117
+REL-UPD-DOOR2-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0159
+REL-UPD-DOOR2-1c98aa-3,direct + graph,1,,,,1.0,0.0137
+REL-UPD-DOOR2-1c98aa-4,code,1,,,,1.0,0.0026
+REL-UPD-DOOR2-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0028
+REL-UPD-DOOR2-1c98aa-4,code + text view,1,,,,1.0,0.0027
+REL-UPD-DOOR2-1c98aa-4,direct,1,,,,1.0,0.0158
+REL-UPD-DOOR2-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0162
+REL-UPD-DOOR2-1c98aa-4,direct + graph,1,,,,1.0,0.0136
+REL-UPD-DOOR2-3ca337-1,code,1,,,,1.0,0.002
+REL-UPD-DOOR2-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0034
+REL-UPD-DOOR2-3ca337-1,code + text view,1,,,,1.0,0.0097
+REL-UPD-DOOR2-3ca337-1,direct,0,,,,0.0,0.0107
+REL-UPD-DOOR2-3ca337-1,"direct, no feedback",1,,,,1.0,0.0052
+REL-UPD-DOOR2-3ca337-1,direct + graph,1,,,,1.0,0.0059
+REL-UPD-DOOR2-3ca337-2,code,1,,,,1.0,0.0025
+REL-UPD-DOOR2-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0028
+REL-UPD-DOOR2-3ca337-2,code + text view,1,,,,1.0,0.0124
+REL-UPD-DOOR2-3ca337-2,direct,0,,,,0.0,0.0051
+REL-UPD-DOOR2-3ca337-2,"direct, no feedback",0,,,,0.0,0.0075
+REL-UPD-DOOR2-3ca337-2,direct + graph,1,,,,1.0,0.0058
+REL-UPD-DOOR2-3ca337-4,code,1,,,,1.0,0.0046
+REL-UPD-DOOR2-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0026
+REL-UPD-DOOR2-3ca337-4,code + text view,1,,,,1.0,0.0096
+REL-UPD-DOOR2-3ca337-4,direct,1,,,,1.0,0.007
+REL-UPD-DOOR2-3ca337-4,"direct, no feedback",1,,,,1.0,0.0082
+REL-UPD-DOOR2-3ca337-4,direct + graph,1,,,,1.0,0.0079
+REL-UPD-DOOR2-3d3be0-1,code,1,,,,1.0,0.0034
+REL-UPD-DOOR2-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0035
+REL-UPD-DOOR2-3d3be0-1,code + text view,1,,,,1.0,0.0089
+REL-UPD-DOOR2-3d3be0-1,direct,0,,,,0.0,0.0094
+REL-UPD-DOOR2-3d3be0-1,"direct, no feedback",0,,,,0.0,0.0088
+REL-UPD-DOOR2-3d3be0-1,direct + graph,0,,,,0.0,0.008
+REL-UPD-DOOR2-3d3be0-3,code,1,,,,1.0,0.0037
+REL-UPD-DOOR2-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0034
+REL-UPD-DOOR2-3d3be0-3,code + text view,1,,,,1.0,0.0148
+REL-UPD-DOOR2-3d3be0-3,direct,1,,,,1.0,0.0084
+REL-UPD-DOOR2-3d3be0-3,"direct, no feedback",0,,,,0.0,0.0077
+REL-UPD-DOOR2-3d3be0-3,direct + graph,1,,,,1.0,0.0088
+REL-UPD-DOOR2-3d3be0-4,code,1,,,,1.0,0.003
+REL-UPD-DOOR2-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0029
+REL-UPD-DOOR2-3d3be0-4,code + text view,1,,,,1.0,0.0131
+REL-UPD-DOOR2-3d3be0-4,direct,1,,,,1.0,0.0125
+REL-UPD-DOOR2-3d3be0-4,"direct, no feedback",1,,,,1.0,0.008
+REL-UPD-DOOR2-3d3be0-4,direct + graph,0,,,,0.0,0.0085
+REL-UPD-DOOR2-9d81a2-1,code,0,,,,0.0,0.0036
+REL-UPD-DOOR2-9d81a2-1,"code, minimal prompt",1,,,,1.0,0.0033
+REL-UPD-DOOR2-9d81a2-1,code + text view,0,,,,0.0,0.0211
+REL-UPD-DOOR2-9d81a2-1,direct,0,,,,0.0,0.0709
+REL-UPD-DOOR2-9d81a2-1,"direct, no feedback",0,,,,0.0,0.055
+REL-UPD-DOOR2-9d81a2-1,direct + graph,1,,,,1.0,0.0609
+REL-UPD-DOOR2-9d81a2-2,code,1,,,,1.0,0.0031
+REL-UPD-DOOR2-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0031
+REL-UPD-DOOR2-9d81a2-2,code + text view,1,,,,1.0,0.0203
+REL-UPD-DOOR2-9d81a2-2,direct,1,,,,1.0,0.0126
+REL-UPD-DOOR2-9d81a2-2,"direct, no feedback",0,,,,0.0,0.057
+REL-UPD-DOOR2-9d81a2-2,direct + graph,1,,,,1.0,0.0118
+REL-UPD-DOOR2-9d81a2-3,code,1,,,,1.0,0.0025
+REL-UPD-DOOR2-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0025
+REL-UPD-DOOR2-9d81a2-3,code + text view,1,,,,1.0,0.0034
+REL-UPD-DOOR2-9d81a2-3,direct,0,,,,0.0,0.0539
+REL-UPD-DOOR2-9d81a2-3,"direct, no feedback",0,,,,0.0,0.0122
+REL-UPD-DOOR2-9d81a2-3,direct + graph,1,,,,1.0,0.0135
+REL-UPD-DOOR2-9d81a2-4,code,1,,,,1.0,0.0033
+REL-UPD-DOOR2-9d81a2-4,"code, minimal prompt",1,,,,1.0,0.0028
+REL-UPD-DOOR2-9d81a2-4,code + text view,1,,,,1.0,0.0173
+REL-UPD-DOOR2-9d81a2-4,direct,0,,,,0.0,0.0122
+REL-UPD-DOOR2-9d81a2-4,"direct, no feedback",0,,,,0.0,0.0524
+REL-UPD-DOOR2-9d81a2-4,direct + graph,1,,,,1.0,0.0129
+REL-UPD-MOVEWALL-1c98aa-3,code,1,,,,1.0,0.01
+REL-UPD-MOVEWALL-1c98aa-3,"code, minimal prompt",1,,,,1.0,0.0139
+REL-UPD-MOVEWALL-1c98aa-3,code + text view,0,,,,0.0,0.0188
+REL-UPD-MOVEWALL-1c98aa-3,direct,1,,,,1.0,0.0113
+REL-UPD-MOVEWALL-1c98aa-3,"direct, no feedback",1,,,,1.0,0.0103
+REL-UPD-MOVEWALL-1c98aa-3,direct + graph,1,,,,1.0,0.0139
+REL-UPD-MOVEWALL-1c98aa-4,code,1,,,,1.0,0.0104
+REL-UPD-MOVEWALL-1c98aa-4,"code, minimal prompt",0,,,,0.0,0.0173
+REL-UPD-MOVEWALL-1c98aa-4,code + text view,1,,,,1.0,0.0063
+REL-UPD-MOVEWALL-1c98aa-4,direct,1,,,,1.0,0.0025
+REL-UPD-MOVEWALL-1c98aa-4,"direct, no feedback",1,,,,1.0,0.0032
+REL-UPD-MOVEWALL-1c98aa-4,direct + graph,1,,,,1.0,0.0042
+REL-UPD-MOVEWALL-1c98aa-5,code,1,,,,1.0,0.0182
+REL-UPD-MOVEWALL-1c98aa-5,"code, minimal prompt",1,,,,1.0,0.0153
+REL-UPD-MOVEWALL-1c98aa-5,code + text view,1,,,,1.0,0.0173
+REL-UPD-MOVEWALL-1c98aa-5,direct,1,,,,1.0,0.0085
+REL-UPD-MOVEWALL-1c98aa-5,"direct, no feedback",1,,,,1.0,0.0139
+REL-UPD-MOVEWALL-1c98aa-5,direct + graph,1,,,,1.0,0.0092
+REL-UPD-MOVEWALL-1c98aa-6,code,1,,,,1.0,0.0072
+REL-UPD-MOVEWALL-1c98aa-6,"code, minimal prompt",1,,,,1.0,0.0098
+REL-UPD-MOVEWALL-1c98aa-6,code + text view,1,,,,1.0,0.0098
+REL-UPD-MOVEWALL-1c98aa-6,direct,1,,,,1.0,0.0131
+REL-UPD-MOVEWALL-1c98aa-6,"direct, no feedback",0,,,,0.0,0.0042
+REL-UPD-MOVEWALL-1c98aa-6,direct + graph,1,,,,1.0,0.0067
+REL-UPD-MOVEWALL-1c98aa-7,code,1,,,,1.0,0.0077
+REL-UPD-MOVEWALL-1c98aa-7,"code, minimal prompt",1,,,,1.0,0.0104
+REL-UPD-MOVEWALL-1c98aa-7,code + text view,1,,,,1.0,0.0101
+REL-UPD-MOVEWALL-1c98aa-7,direct,1,,,,1.0,0.0034
+REL-UPD-MOVEWALL-1c98aa-7,"direct, no feedback",1,,,,1.0,0.0036
+REL-UPD-MOVEWALL-1c98aa-7,direct + graph,1,,,,1.0,0.0028
+REL-UPD-MOVEWALL-1c98aa-8,code,1,,,,1.0,0.0067
+REL-UPD-MOVEWALL-1c98aa-8,"code, minimal prompt",1,,,,1.0,0.0139
+REL-UPD-MOVEWALL-1c98aa-8,code + text view,1,,,,1.0,0.0172
+REL-UPD-MOVEWALL-1c98aa-8,direct,0,,,,0.0,0.0397
+REL-UPD-MOVEWALL-1c98aa-8,"direct, no feedback",1,,,,1.0,0.0129
+REL-UPD-MOVEWALL-1c98aa-8,direct + graph,1,,,,1.0,0.0343
+REL-UPD-MOVEWALL-3ca337-1,code,1,,,,1.0,0.01
+REL-UPD-MOVEWALL-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0158
+REL-UPD-MOVEWALL-3ca337-1,code + text view,1,,,,1.0,0.0143
+REL-UPD-MOVEWALL-3ca337-1,direct,1,,,,1.0,0.0069
+REL-UPD-MOVEWALL-3ca337-1,"direct, no feedback",1,,,,1.0,0.0093
+REL-UPD-MOVEWALL-3ca337-1,direct + graph,1,,,,1.0,0.0078
+REL-UPD-MOVEWALL-3d3be0-1,code,1,,,,1.0,0.0201
+REL-UPD-MOVEWALL-3d3be0-1,"code, minimal prompt",0,,,,0.0,0.0254
+REL-UPD-MOVEWALL-3d3be0-1,code + text view,0,,,,0.0,0.0208
+REL-UPD-MOVEWALL-3d3be0-1,direct,1,,,,1.0,0.0096
+REL-UPD-MOVEWALL-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0067
+REL-UPD-MOVEWALL-3d3be0-1,direct + graph,1,,,,1.0,0.0166
+REL-UPD-MOVEWALL-3d3be0-10,code,1,,,,1.0,0.0094
+REL-UPD-MOVEWALL-3d3be0-10,"code, minimal prompt",1,,,,1.0,0.0129
+REL-UPD-MOVEWALL-3d3be0-10,code + text view,1,,,,1.0,0.0148
+REL-UPD-MOVEWALL-3d3be0-10,direct,1,,,,1.0,0.0058
+REL-UPD-MOVEWALL-3d3be0-10,"direct, no feedback",1,,,,1.0,0.0082
+REL-UPD-MOVEWALL-3d3be0-10,direct + graph,1,,,,1.0,0.0085
+REL-UPD-MOVEWALL-3d3be0-2,code,1,,,,1.0,0.0141
+REL-UPD-MOVEWALL-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0177
+REL-UPD-MOVEWALL-3d3be0-2,code + text view,1,,,,1.0,0.0302
+REL-UPD-MOVEWALL-3d3be0-2,direct,1,,,,1.0,0.0086
+REL-UPD-MOVEWALL-3d3be0-2,"direct, no feedback",1,,,,1.0,0.0089
+REL-UPD-MOVEWALL-3d3be0-2,direct + graph,1,,,,1.0,0.0082
+REL-UPD-MOVEWALL-3d3be0-3,code,0,,,,0.0,0.0213
+REL-UPD-MOVEWALL-3d3be0-3,"code, minimal prompt",0,,,,0.0,0.0143
+REL-UPD-MOVEWALL-3d3be0-3,code + text view,1,,,,1.0,0.0296
+REL-UPD-MOVEWALL-3d3be0-3,direct,1,,,,1.0,0.0069
+REL-UPD-MOVEWALL-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0095
+REL-UPD-MOVEWALL-3d3be0-3,direct + graph,1,,,,1.0,0.0124
+REL-UPD-MOVEWALL-3d3be0-4,code,1,,,,1.0,0.0079
+REL-UPD-MOVEWALL-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.009
+REL-UPD-MOVEWALL-3d3be0-4,code + text view,1,,,,1.0,0.0158
+REL-UPD-MOVEWALL-3d3be0-4,direct,1,,,,1.0,0.006
+REL-UPD-MOVEWALL-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0081
+REL-UPD-MOVEWALL-3d3be0-4,direct + graph,1,,,,1.0,0.0116
+REL-UPD-MOVEWALL-3d3be0-5,code,1,,,,1.0,0.0056
+REL-UPD-MOVEWALL-3d3be0-5,"code, minimal prompt",1,,,,1.0,0.0109
+REL-UPD-MOVEWALL-3d3be0-5,code + text view,1,,,,1.0,0.0191
+REL-UPD-MOVEWALL-3d3be0-5,direct,1,,,,1.0,0.0055
+REL-UPD-MOVEWALL-3d3be0-5,"direct, no feedback",1,,,,1.0,0.0077
+REL-UPD-MOVEWALL-3d3be0-5,direct + graph,1,,,,1.0,0.0081
+REL-UPD-MOVEWALL-3d3be0-7,code,1,,,,1.0,0.0113
+REL-UPD-MOVEWALL-3d3be0-7,"code, minimal prompt",1,,,,1.0,0.0206
+REL-UPD-MOVEWALL-3d3be0-7,code + text view,1,,,,1.0,0.0123
+REL-UPD-MOVEWALL-3d3be0-7,direct,1,,,,1.0,0.004
+REL-UPD-MOVEWALL-3d3be0-7,"direct, no feedback",1,,,,1.0,0.0081
+REL-UPD-MOVEWALL-3d3be0-7,direct + graph,1,,,,1.0,0.0046
+REL-UPD-MOVEWALL-3d3be0-8,code,1,,,,1.0,0.0056
+REL-UPD-MOVEWALL-3d3be0-8,"code, minimal prompt",1,,,,1.0,0.0071
+REL-UPD-MOVEWALL-3d3be0-8,code + text view,1,,,,1.0,0.0132
+REL-UPD-MOVEWALL-3d3be0-8,direct,1,,,,1.0,0.0063
+REL-UPD-MOVEWALL-3d3be0-8,"direct, no feedback",1,,,,1.0,0.0072
+REL-UPD-MOVEWALL-3d3be0-8,direct + graph,1,,,,1.0,0.0113
+REL-UPD-MOVEWALL-3d3be0-9,code,1,,,,1.0,0.0148
+REL-UPD-MOVEWALL-3d3be0-9,"code, minimal prompt",1,,,,1.0,0.0073
+REL-UPD-MOVEWALL-3d3be0-9,code + text view,1,,,,1.0,0.0219
+REL-UPD-MOVEWALL-3d3be0-9,direct,1,,,,1.0,0.0058
+REL-UPD-MOVEWALL-3d3be0-9,"direct, no feedback",1,,,,1.0,0.0079
+REL-UPD-MOVEWALL-3d3be0-9,direct + graph,1,,,,1.0,0.0076
+REL-UPD-WALL-1c98aa-1,code,1,,,,1.0,0.0016
+REL-UPD-WALL-1c98aa-1,"code, minimal prompt",1,,,,1.0,0.0021
+REL-UPD-WALL-1c98aa-1,code + text view,1,,,,1.0,0.0062
+REL-UPD-WALL-1c98aa-1,direct,0,,,,0.0,0.0098
+REL-UPD-WALL-1c98aa-1,"direct, no feedback",0,,,,0.0,0.0098
+REL-UPD-WALL-1c98aa-1,direct + graph,1,,,,1.0,0.0135
+REL-UPD-WALL-1c98aa-4,code,1,,,,1.0,0.0015
+REL-UPD-WALL-1c98aa-4,"code, minimal prompt",1,,,,1.0,0.0016
+REL-UPD-WALL-1c98aa-4,code + text view,0,,,,0.0,0.013
+REL-UPD-WALL-1c98aa-4,direct,0,,,,0.0,0.0102
+REL-UPD-WALL-1c98aa-4,"direct, no feedback",0,,,,0.0,0.0074
+REL-UPD-WALL-1c98aa-4,direct + graph,1,,,,1.0,0.0134
+REL-UPD-WALL-3ca337-1,code,1,,,,1.0,0.0014
+REL-UPD-WALL-3ca337-1,"code, minimal prompt",1,,,,1.0,0.0024
+REL-UPD-WALL-3ca337-1,code + text view,1,,,,1.0,0.0056
+REL-UPD-WALL-3ca337-1,direct,1,,,,1.0,0.0065
+REL-UPD-WALL-3ca337-1,"direct, no feedback",1,,,,1.0,0.008
+REL-UPD-WALL-3ca337-1,direct + graph,0,,,,0.0,0.0059
+REL-UPD-WALL-3ca337-2,code,1,,,,1.0,0.0017
+REL-UPD-WALL-3ca337-2,"code, minimal prompt",1,,,,1.0,0.0016
+REL-UPD-WALL-3ca337-2,code + text view,1,,,,1.0,0.0081
+REL-UPD-WALL-3ca337-2,direct,1,,,,1.0,0.0077
+REL-UPD-WALL-3ca337-2,"direct, no feedback",1,,,,1.0,0.0098
+REL-UPD-WALL-3ca337-2,direct + graph,1,,,,1.0,0.0058
+REL-UPD-WALL-3ca337-4,code,1,,,,1.0,0.0012
+REL-UPD-WALL-3ca337-4,"code, minimal prompt",1,,,,1.0,0.0016
+REL-UPD-WALL-3ca337-4,code + text view,1,,,,1.0,0.0066
+REL-UPD-WALL-3ca337-4,direct,1,,,,1.0,0.0065
+REL-UPD-WALL-3ca337-4,"direct, no feedback",1,,,,1.0,0.0064
+REL-UPD-WALL-3ca337-4,direct + graph,1,,,,1.0,0.0062
+REL-UPD-WALL-3d3be0-1,code,1,,,,1.0,0.0028
+REL-UPD-WALL-3d3be0-1,"code, minimal prompt",1,,,,1.0,0.0015
+REL-UPD-WALL-3d3be0-1,code + text view,1,,,,1.0,0.0037
+REL-UPD-WALL-3d3be0-1,direct,1,,,,1.0,0.0057
+REL-UPD-WALL-3d3be0-1,"direct, no feedback",1,,,,1.0,0.0052
+REL-UPD-WALL-3d3be0-1,direct + graph,1,,,,1.0,0.0079
+REL-UPD-WALL-3d3be0-2,code,1,,,,1.0,0.002
+REL-UPD-WALL-3d3be0-2,"code, minimal prompt",1,,,,1.0,0.0018
+REL-UPD-WALL-3d3be0-2,code + text view,1,,,,1.0,0.0079
+REL-UPD-WALL-3d3be0-2,direct,1,,,,1.0,0.0059
+REL-UPD-WALL-3d3be0-2,"direct, no feedback",1,,,,1.0,0.008
+REL-UPD-WALL-3d3be0-2,direct + graph,1,,,,1.0,0.0082
+REL-UPD-WALL-3d3be0-3,code,1,,,,1.0,0.0013
+REL-UPD-WALL-3d3be0-3,"code, minimal prompt",1,,,,1.0,0.0021
+REL-UPD-WALL-3d3be0-3,code + text view,1,,,,1.0,0.003
+REL-UPD-WALL-3d3be0-3,direct,1,,,,1.0,0.0068
+REL-UPD-WALL-3d3be0-3,"direct, no feedback",1,,,,1.0,0.0052
+REL-UPD-WALL-3d3be0-3,direct + graph,1,,,,1.0,0.0077
+REL-UPD-WALL-3d3be0-4,code,1,,,,1.0,0.0015
+REL-UPD-WALL-3d3be0-4,"code, minimal prompt",1,,,,1.0,0.0019
+REL-UPD-WALL-3d3be0-4,code + text view,1,,,,1.0,0.0066
+REL-UPD-WALL-3d3be0-4,direct,1,,,,1.0,0.0059
+REL-UPD-WALL-3d3be0-4,"direct, no feedback",1,,,,1.0,0.0054
+REL-UPD-WALL-3d3be0-4,direct + graph,1,,,,1.0,0.0077
+REL-UPD-WALL-9d81a2-1,code,1,,,,1.0,0.0013
+REL-UPD-WALL-9d81a2-1,"code, minimal prompt",1,,,,1.0,0.0014
+REL-UPD-WALL-9d81a2-1,code + text view,1,,,,1.0,0.0102
+REL-UPD-WALL-9d81a2-1,direct,1,,,,1.0,0.0548
+REL-UPD-WALL-9d81a2-1,"direct, no feedback",1,,,,1.0,0.048
+REL-UPD-WALL-9d81a2-1,direct + graph,1,,,,1.0,0.0527
+REL-UPD-WALL-9d81a2-2,code,1,,,,1.0,0.0015
+REL-UPD-WALL-9d81a2-2,"code, minimal prompt",1,,,,1.0,0.0019
+REL-UPD-WALL-9d81a2-2,code + text view,1,,,,1.0,0.0108
+REL-UPD-WALL-9d81a2-2,direct,1,,,,1.0,0.0885
+REL-UPD-WALL-9d81a2-2,"direct, no feedback",1,,,,1.0,0.0516
+REL-UPD-WALL-9d81a2-2,direct + graph,1,,,,1.0,0.0128
+REL-UPD-WALL-9d81a2-3,code,1,,,,1.0,0.0013
+REL-UPD-WALL-9d81a2-3,"code, minimal prompt",1,,,,1.0,0.0016
+REL-UPD-WALL-9d81a2-3,code + text view,1,,,,1.0,0.0123
+REL-UPD-WALL-9d81a2-3,direct,1,,,,1.0,0.0595
+REL-UPD-WALL-9d81a2-3,"direct, no feedback",1,,,,1.0,0.0515
+REL-UPD-WALL-9d81a2-3,direct + graph,1,,,,1.0,0.0127
+REL-UPD-WALL-9d81a2-4,code,1,,,,1.0,0.0023
+REL-UPD-WALL-9d81a2-4,"code, minimal prompt",1,,,,1.0,0.0016
+REL-UPD-WALL-9d81a2-4,code + text view,1,,,,1.0,0.0123
+REL-UPD-WALL-9d81a2-4,direct,1,,,,1.0,0.0109
+REL-UPD-WALL-9d81a2-4,"direct, no feedback",1,,,,1.0,0.0373
+REL-UPD-WALL-9d81a2-4,direct + graph,1,,,,1.0,0.0127
+ROM-CRE-DIR-A-001,code,0,1.0,0.5,1.0,0.8333,0.0041
+ROM-CRE-DIR-A-001,"code, minimal prompt",0,1.0,0.5,1.0,0.8333,0.0041
+ROM-CRE-DIR-A-001,code + text view,0,1.0,0.75,1.0,0.9167,0.0074
+ROM-CRE-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0022
+ROM-CRE-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0022
+ROM-CRE-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0021
+ROM-CRE-DIR-A-002,code,0,1.0,0.75,1.0,0.9167,0.0047
+ROM-CRE-DIR-A-002,"code, minimal prompt",0,1.0,0.75,1.0,0.9167,0.0056
+ROM-CRE-DIR-A-002,code + text view,0,1.0,0.75,1.0,0.9167,0.0106
+ROM-CRE-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0018
+ROM-CRE-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0024
+ROM-CRE-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0026
+ROM-CRE-DIR-A-004,code,0,1.0,0.5,1.0,0.8333,0.0032
+ROM-CRE-DIR-A-004,"code, minimal prompt",0,0.3844,0.5,1.0,0.6281,0.0022
+ROM-CRE-DIR-A-004,code + text view,0,1.0,0.5,1.0,0.8333,0.0052
+ROM-CRE-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0028
+ROM-CRE-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0027
+ROM-CRE-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0028
+ROM-CRE-DIR-R-001,code,0,1.0,0.75,0.9,0.8833,0.0037
+ROM-CRE-DIR-R-001,"code, minimal prompt",0,1.0,0.5,0.9,0.8,0.0024
+ROM-CRE-DIR-R-001,code + text view,0,1.0,0.5,0.9,0.8,0.0055
+ROM-CRE-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0079
+ROM-CRE-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.008
+ROM-CRE-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0122
+ROM-CRE-DIR-R-002,code,0,1.0,0.5,0.9588,0.8196,0.0038
+ROM-CRE-DIR-R-002,"code, minimal prompt",0,1.0,0.75,0.9588,0.9029,0.0044
+ROM-CRE-DIR-R-002,code + text view,0,1.0,0.5,0.9588,0.8196,0.004
+ROM-CRE-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.005
+ROM-CRE-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0051
+ROM-CRE-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0048
+ROM-CRE-DIR-R-003,code,0,1.0,0.75,0.9904,0.9135,0.0054
+ROM-CRE-DIR-R-003,"code, minimal prompt",0,0.0,0.0,0.2685,0.0895,0.0071
+ROM-CRE-DIR-R-003,code + text view,0,1.0,0.5,0.9904,0.8301,0.0101
+ROM-CRE-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0066
+ROM-CRE-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0072
+ROM-CRE-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0084
+ROM-CRE-DIR-R-004,code,0,1.0,0.5,1.0,0.8332,0.0034
+ROM-CRE-DIR-R-004,"code, minimal prompt",0,1.0,0.5,1.0,0.8332,0.0046
+ROM-CRE-DIR-R-004,code + text view,0,1.0,0.5,1.0,0.8332,0.0082
+ROM-CRE-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.008
+ROM-CRE-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0078
+ROM-CRE-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0107
+ROM-CRE-SPA-A-002,code,0,1.0,0.5,0.9533,0.8178,0.0085
+ROM-CRE-SPA-A-002,"code, minimal prompt",0,1.0,1.0,0.58,0.86,0.0059
+ROM-CRE-SPA-A-002,code + text view,0,1.0,1.0,0.4556,0.8185,0.0078
+ROM-CRE-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0017
+ROM-CRE-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0019
+ROM-CRE-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0019
+ROM-CRE-SPA-A-003,code,0,1.0,0.75,0.4273,0.7258,0.0037
+ROM-CRE-SPA-A-003,"code, minimal prompt",0,1.0,0.75,0.4273,0.7258,0.0044
+ROM-CRE-SPA-A-003,code + text view,0,1.0,0.5,0.4273,0.6424,0.0043
+ROM-CRE-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0025
+ROM-CRE-SPA-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0023
+ROM-CRE-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0025
+ROM-CRE-SPA-A-004,code,0,1.0,0.5,0.4273,0.6424,0.0062
+ROM-CRE-SPA-A-004,"code, minimal prompt",0,1.0,0.75,0.4273,0.7258,0.0047
+ROM-CRE-SPA-A-004,code + text view,0,1.0,0.75,0.4273,0.7258,0.0063
+ROM-CRE-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0016
+ROM-CRE-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0015
+ROM-CRE-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0021
+ROM-CRE-SPA-R-001,code,0,0.0,0.0,0.0,0.0,0.008
+ROM-CRE-SPA-R-001,"code, minimal prompt",0,1.0,0.75,0.4556,0.7351,0.0054
+ROM-CRE-SPA-R-001,code + text view,0,1.0,0.75,0.4556,0.7352,0.0107
+ROM-CRE-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0078
+ROM-CRE-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0077
+ROM-CRE-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0107
+ROM-CRE-SPA-R-002,code,0,1.0,0.5,0.44,0.6467,0.0096
+ROM-CRE-SPA-R-002,"code, minimal prompt",0,1.0,0.75,0.44,0.73,0.0071
+ROM-CRE-SPA-R-002,code + text view,0,0.0,0.0,0.0,0.0,0.0174
+ROM-CRE-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0139
+ROM-CRE-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0115
+ROM-CRE-SPA-R-002,direct + graph,0,0.0,0.0,0.0,0.0,0.0068
+ROM-CRE-SPA-R-003,code,0,1.0,0.5,0.3368,0.6123,0.0056
+ROM-CRE-SPA-R-003,"code, minimal prompt",0,1.0,0.5,0.3368,0.6123,0.006
+ROM-CRE-SPA-R-003,code + text view,0,1.0,0.5,0.3368,0.6123,0.0095
+ROM-CRE-SPA-R-003,direct,1,1.0,1.0,0.9904,0.9968,0.0052
+ROM-CRE-SPA-R-003,"direct, no feedback",1,1.0,1.0,0.9904,0.9968,0.0054
+ROM-CRE-SPA-R-003,direct + graph,1,1.0,1.0,0.9904,0.9968,0.0065
+ROM-CRE-TOP-A-001,code,0,1.0,0.5,0.5,0.6667,0.0041
+ROM-CRE-TOP-A-001,"code, minimal prompt",0,1.0,0.75,0.5,0.75,0.004
+ROM-CRE-TOP-A-001,code + text view,0,1.0,0.75,0.5,0.75,0.0048
+ROM-CRE-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0015
+ROM-CRE-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+ROM-CRE-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+ROM-CRE-TOP-A-002,code,0,1.0,0.5,0.4556,0.6519,0.0037
+ROM-CRE-TOP-A-002,"code, minimal prompt",0,1.0,0.75,0.4556,0.7352,0.0044
+ROM-CRE-TOP-A-002,code + text view,0,1.0,0.75,0.9,0.8833,0.0063
+ROM-CRE-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0017
+ROM-CRE-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0017
+ROM-CRE-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+ROM-CRE-TOP-A-004,code,0,1.0,0.75,0.4273,0.7258,0.0039
+ROM-CRE-TOP-A-004,"code, minimal prompt",0,1.0,0.5,0.4273,0.6424,0.0043
+ROM-CRE-TOP-A-004,code + text view,0,1.0,0.75,0.4273,0.7258,0.0057
+ROM-CRE-TOP-A-004,direct,1,1.0,1.0,1.0,1.0,0.0015
+ROM-CRE-TOP-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+ROM-CRE-TOP-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0019
+ROM-CRE-TOP-R-001,code,0,1.0,0.5,0.4556,0.6519,0.0038
+ROM-CRE-TOP-R-001,"code, minimal prompt",0,1.0,0.75,0.4556,0.7352,0.0062
+ROM-CRE-TOP-R-001,code + text view,0,1.0,0.75,0.4556,0.7352,0.0129
+ROM-CRE-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0123
+ROM-CRE-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0078
+ROM-CRE-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0098
+ROM-CRE-TOP-R-002,code,0,1.0,0.75,0.3,0.6833,0.0066
+ROM-CRE-TOP-R-002,"code, minimal prompt",0,1.0,0.5,0.44,0.6467,0.0043
+ROM-CRE-TOP-R-002,code + text view,0,1.0,0.5,0.86,0.7867,0.0072
+ROM-CRE-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0032
+ROM-CRE-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0032
+ROM-CRE-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+ROM-CRE-TOP-R-003,code,0,1.0,0.5,0.3368,0.6123,0.004
+ROM-CRE-TOP-R-003,"code, minimal prompt",0,1.0,0.5,0.4667,0.6556,0.0047
+ROM-CRE-TOP-R-003,code + text view,0,1.0,0.75,0.3368,0.6956,0.0079
+ROM-CRE-TOP-R-003,direct,1,1.0,1.0,0.9904,0.9968,0.0084
+ROM-CRE-TOP-R-003,"direct, no feedback",1,1.0,1.0,0.9904,0.9968,0.0048
+ROM-CRE-TOP-R-003,direct + graph,1,1.0,1.0,0.9904,0.9968,0.0071
+ROM-CRE-TOP-R-004,code,0,1.0,0.5,0.475,0.6582,0.0051
+ROM-CRE-TOP-R-004,"code, minimal prompt",0,1.0,0.5,0.475,0.6582,0.0038
+ROM-CRE-TOP-R-004,code + text view,0,1.0,0.75,0.475,0.7417,0.01
+ROM-CRE-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.0108
+ROM-CRE-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0087
+ROM-CRE-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0108
+ROM-DEL-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.003
+ROM-DEL-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0034
+ROM-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+ROM-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0023
+ROM-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+ROM-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0022
+ROM-DEL-DIR-A-003,code,1,1.0,1.0,1.0,1.0,0.0021
+ROM-DEL-DIR-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0024
+ROM-DEL-DIR-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.0029
+ROM-DEL-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0014
+ROM-DEL-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+ROM-DEL-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0019
+ROM-DEL-DIR-A-004,code,1,1.0,1.0,1.0,1.0,0.0025
+ROM-DEL-DIR-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+ROM-DEL-DIR-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0037
+ROM-DEL-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0013
+ROM-DEL-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0017
+ROM-DEL-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+ROM-DEL-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0027
+ROM-DEL-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0037
+ROM-DEL-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+ROM-DEL-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0044
+ROM-DEL-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0085
+ROM-DEL-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+ROM-DEL-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0029
+ROM-DEL-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0032
+ROM-DEL-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0039
+ROM-DEL-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0037
+ROM-DEL-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0063
+ROM-DEL-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0017
+ROM-DEL-DIR-R-003,code,1,1.0,1.0,1.0,1.0,0.0025
+ROM-DEL-DIR-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0034
+ROM-DEL-DIR-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0043
+ROM-DEL-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0064
+ROM-DEL-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.008
+ROM-DEL-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0043
+ROM-DEL-DIR-R-004,code,1,1.0,1.0,1.0,1.0,0.0022
+ROM-DEL-DIR-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0035
+ROM-DEL-DIR-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0051
+ROM-DEL-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.007
+ROM-DEL-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0065
+ROM-DEL-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0033
+ROM-DEL-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0017
+ROM-DEL-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0016
+ROM-DEL-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0018
+ROM-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+ROM-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-SPA-A-002,code,0,1.0,1.0,0.9632,0.9877,0.0018
+ROM-DEL-SPA-A-002,"code, minimal prompt",0,1.0,1.0,0.9632,0.9877,0.001
+ROM-DEL-SPA-A-002,code + text view,0,1.0,1.0,0.9632,0.9877,0.0021
+ROM-DEL-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.001
+ROM-DEL-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.001
+ROM-DEL-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+ROM-DEL-SPA-A-004,code,1,1.0,1.0,1.0,1.0,0.0022
+ROM-DEL-SPA-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0023
+ROM-DEL-SPA-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0023
+ROM-DEL-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0022
+ROM-DEL-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0019
+ROM-DEL-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+ROM-DEL-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0051
+ROM-DEL-SPA-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.004
+ROM-DEL-SPA-R-002,code + text view,0,0.0,0.0,0.0,0.0,0.0103
+ROM-DEL-SPA-R-002,direct,0,0.0,0.0,0.0,0.0,0.0059
+ROM-DEL-SPA-R-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0073
+ROM-DEL-SPA-R-002,direct + graph,0,0.0,0.0,0.0,0.0,0.0047
+ROM-DEL-SPA-R-003,code,0,1.0,1.0,0.9417,0.9806,0.0046
+ROM-DEL-SPA-R-003,"code, minimal prompt",0,1.0,1.0,0.9417,0.9806,0.0039
+ROM-DEL-SPA-R-003,code + text view,0,0.0,0.0,0.0,0.0,0.0097
+ROM-DEL-SPA-R-003,direct,1,1.0,1.0,1.0,1.0,0.0096
+ROM-DEL-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0093
+ROM-DEL-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0059
+ROM-DEL-SPA-R-004,code,1,1.0,1.0,1.0,1.0,0.0048
+ROM-DEL-SPA-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0027
+ROM-DEL-SPA-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0072
+ROM-DEL-SPA-R-004,direct,1,1.0,1.0,1.0,1.0,0.0052
+ROM-DEL-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0048
+ROM-DEL-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0053
+ROM-DEL-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0019
+ROM-DEL-TOP-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0012
+ROM-DEL-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.001
+ROM-DEL-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+ROM-DEL-TOP-A-002,code,0,1.0,1.0,0.9632,0.9877,0.0014
+ROM-DEL-TOP-A-002,"code, minimal prompt",0,1.0,1.0,0.9632,0.9877,0.0009
+ROM-DEL-TOP-A-002,code + text view,0,1.0,1.0,0.9632,0.9877,0.0016
+ROM-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0013
+ROM-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.001
+ROM-DEL-TOP-A-004,code,1,1.0,1.0,1.0,1.0,0.0014
+ROM-DEL-TOP-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0014
+ROM-DEL-TOP-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0016
+ROM-DEL-TOP-A-004,direct,1,1.0,1.0,1.0,1.0,0.0011
+ROM-DEL-TOP-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.001
+ROM-DEL-TOP-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+ROM-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0018
+ROM-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0012
+ROM-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0025
+ROM-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0021
+ROM-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.002
+ROM-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0025
+ROM-DEL-TOP-R-003,code,0,1.0,1.0,0.9417,0.9806,0.0034
+ROM-DEL-TOP-R-003,"code, minimal prompt",0,1.0,1.0,0.9417,0.9806,0.005
+ROM-DEL-TOP-R-003,code + text view,0,1.0,1.0,0.9417,0.9806,0.0046
+ROM-DEL-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0033
+ROM-DEL-TOP-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0037
+ROM-DEL-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+ROM-DEL-TOP-R-004,code,1,1.0,1.0,1.0,1.0,0.0016
+ROM-DEL-TOP-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.002
+ROM-DEL-TOP-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0067
+ROM-DEL-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.0044
+ROM-DEL-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0044
+ROM-DEL-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0053
+ROM-UPD-DIR-A-001,code,1,1.0,1.0,1.0,1.0,0.007
+ROM-UPD-DIR-A-001,"code, minimal prompt",0,1.0,1.0,0.95,0.9833,0.0101
+ROM-UPD-DIR-A-001,code + text view,0,1.0,1.0,0.9741,0.9914,0.0073
+ROM-UPD-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0017
+ROM-UPD-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0017
+ROM-UPD-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0022
+ROM-UPD-DIR-A-003,code,0,1.0,1.0,0.3,0.7667,0.0015
+ROM-UPD-DIR-A-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.001
+ROM-UPD-DIR-A-003,code + text view,0,1.0,1.0,0.3,0.7667,0.0021
+ROM-UPD-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0021
+ROM-UPD-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0027
+ROM-UPD-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+ROM-UPD-DIR-A-004,code,0,1.0,1.0,0.3,0.7667,0.0009
+ROM-UPD-DIR-A-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0011
+ROM-UPD-DIR-A-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0017
+ROM-UPD-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0014
+ROM-UPD-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+ROM-UPD-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0017
+ROM-UPD-DIR-R-001,code,0,1.0,1.0,0.9759,0.992,0.0077
+ROM-UPD-DIR-R-001,"code, minimal prompt",0,1.0,1.0,0.9759,0.992,0.0147
+ROM-UPD-DIR-R-001,code + text view,0,1.0,1.0,0.9759,0.992,0.0168
+ROM-UPD-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0098
+ROM-UPD-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0143
+ROM-UPD-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.006
+ROM-UPD-DIR-R-003,code,0,1.0,1.0,0.3,0.7667,0.0012
+ROM-UPD-DIR-R-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0014
+ROM-UPD-DIR-R-003,code + text view,0,1.0,1.0,0.3,0.7667,0.0052
+ROM-UPD-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0037
+ROM-UPD-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0142
+ROM-UPD-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0076
+ROM-UPD-DIR-R-004,code,1,1.0,1.0,1.0,1.0,0.0014
+ROM-UPD-DIR-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0013
+ROM-UPD-DIR-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.004
+ROM-UPD-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.0082
+ROM-UPD-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.01
+ROM-UPD-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0096
+ROM-UPD-SPA-A-001,code,0,1.0,1.0,0.9741,0.9914,0.0053
+ROM-UPD-SPA-A-001,"code, minimal prompt",0,1.0,1.0,0.9741,0.9914,0.0076
+ROM-UPD-SPA-A-001,code + text view,0,1.0,1.0,0.9741,0.9914,0.0042
+ROM-UPD-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0015
+ROM-UPD-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+ROM-UPD-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+ROM-UPD-SPA-A-003,code,0,1.0,1.0,0.3,0.7667,0.0026
+ROM-UPD-SPA-A-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0026
+ROM-UPD-SPA-A-003,code + text view,0,1.0,1.0,0.3,0.7667,0.0036
+ROM-UPD-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0017
+ROM-UPD-SPA-A-003,"direct, no feedback",0,1.0,1.0,0.2,0.7333,0.003
+ROM-UPD-SPA-A-003,direct + graph,0,1.0,1.0,0.2,0.7333,0.0027
+ROM-UPD-SPA-A-004,code,0,1.0,1.0,0.3,0.7667,0.0028
+ROM-UPD-SPA-A-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0031
+ROM-UPD-SPA-A-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0026
+ROM-UPD-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0013
+ROM-UPD-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0015
+ROM-UPD-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+ROM-UPD-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0072
+ROM-UPD-SPA-R-001,"code, minimal prompt",0,1.0,1.0,0.9222,0.9741,0.008
+ROM-UPD-SPA-R-001,code + text view,0,0.7486,0.75,0.25,0.5829,0.019
+ROM-UPD-SPA-R-001,direct,0,0.0,0.0,0.0933,0.0311,0.0241
+ROM-UPD-SPA-R-001,"direct, no feedback",0,0.0,0.0,0.14,0.0467,0.0167
+ROM-UPD-SPA-R-001,direct + graph,0,0.7901,0.75,0.4302,0.6568,0.0142
+ROM-UPD-SPA-R-003,code,0,1.0,1.0,0.3,0.7667,0.0025
+ROM-UPD-SPA-R-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0032
+ROM-UPD-SPA-R-003,code + text view,0,1.0,1.0,0.3,0.7667,0.0051
+ROM-UPD-SPA-R-003,direct,0,1.0,1.0,1.0,1.0,0.0057
+ROM-UPD-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0143
+ROM-UPD-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0045
+ROM-UPD-SPA-R-004,code,1,1.0,1.0,1.0,1.0,0.0024
+ROM-UPD-SPA-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0031
+ROM-UPD-SPA-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0084
+ROM-UPD-SPA-R-004,direct,1,1.0,1.0,1.0,1.0,0.0063
+ROM-UPD-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0079
+ROM-UPD-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0098
+ROM-UPD-TOP-A-001,code,0,1.0,1.0,0.7667,0.9222,0.008
+ROM-UPD-TOP-A-001,"code, minimal prompt",0,1.0,1.0,0.7529,0.9176,0.0065
+ROM-UPD-TOP-A-001,code + text view,0,1.0,1.0,0.7162,0.9054,0.0049
+ROM-UPD-TOP-A-001,direct,0,0.0,0.0,0.36,0.12,0.0022
+ROM-UPD-TOP-A-001,"direct, no feedback",0,0.0,0.0,0.36,0.12,0.0019
+ROM-UPD-TOP-A-001,direct + graph,0,0.0,0.0,0.6162,0.2054,0.0026
+ROM-UPD-TOP-A-002,code,0,1.0,1.0,0.76,0.92,0.0077
+ROM-UPD-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.006
+ROM-UPD-TOP-A-002,code + text view,0,1.0,1.0,0.6667,0.8889,0.0068
+ROM-UPD-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0031
+ROM-UPD-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0027
+ROM-UPD-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0028
+ROM-UPD-TOP-A-003,code,0,1.0,1.0,0.3,0.7667,0.0061
+ROM-UPD-TOP-A-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0051
+ROM-UPD-TOP-A-003,code + text view,0,1.0,1.0,0.3,0.7667,0.01
+ROM-UPD-TOP-A-003,direct,0,1.0,1.0,0.2,0.7333,0.0022
+ROM-UPD-TOP-A-003,"direct, no feedback",0,1.0,1.0,0.2,0.7333,0.0028
+ROM-UPD-TOP-A-003,direct + graph,0,1.0,1.0,0.2,0.7333,0.0027
+ROM-UPD-TOP-R-001,code,0,1.0,1.0,0.55,0.85,0.0061
+ROM-UPD-TOP-R-001,"code, minimal prompt",0,1.0,1.0,0.95,0.9833,0.0062
+ROM-UPD-TOP-R-001,code + text view,0,1.0,1.0,0.95,0.9833,0.0098
+ROM-UPD-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0085
+ROM-UPD-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0079
+ROM-UPD-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0112
+ROM-UPD-TOP-R-003,code,0,1.0,1.0,0.3,0.7667,0.0074
+ROM-UPD-TOP-R-003,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0033
+ROM-UPD-TOP-R-003,code + text view,0,1.0,1.0,0.3,0.7667,0.0056
+ROM-UPD-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0039
+ROM-UPD-TOP-R-003,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0159
+ROM-UPD-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0046
+ROM-UPD-TOP-R-004,code,1,1.0,1.0,1.0,1.0,0.0037
+ROM-UPD-TOP-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0046
+ROM-UPD-TOP-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0079
+ROM-UPD-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.0086
+ROM-UPD-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0052
+ROM-UPD-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0103
+SLB-CRE-DIR-A-002,code,0,1.0,0.5556,1.0,0.8519,0.0024
+SLB-CRE-DIR-A-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0021
+SLB-CRE-DIR-A-002,code + text view,0,1.0,0.5,1.0,0.8333,0.0024
+SLB-CRE-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.001
+SLB-CRE-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-CRE-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+SLB-CRE-DIR-A-003,code,0,1.0,0.5,1.0,0.8333,0.0037
+SLB-CRE-DIR-A-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0041
+SLB-CRE-DIR-A-003,code + text view,0,1.0,0.625,1.0,0.875,0.0056
+SLB-CRE-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0019
+SLB-CRE-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+SLB-CRE-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0017
+SLB-CRE-DIR-A-004,code,0,1.0,0.5556,1.0,0.8519,0.0038
+SLB-CRE-DIR-A-004,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.003
+SLB-CRE-DIR-A-004,code + text view,0,1.0,0.5,1.0,0.8333,0.0037
+SLB-CRE-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0014
+SLB-CRE-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0015
+SLB-CRE-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-CRE-DIR-R-001,code,0,1.0,0.5,1.0,0.8333,0.0017
+SLB-CRE-DIR-R-001,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.0027
+SLB-CRE-DIR-R-001,code + text view,0,1.0,0.5556,1.0,0.8519,0.0022
+SLB-CRE-DIR-R-001,direct,0,1.0,0.6667,1.0,0.8889,0.0052
+SLB-CRE-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0055
+SLB-CRE-DIR-R-001,direct + graph,0,1.0,0.6667,1.0,0.8889,0.0011
+SLB-CRE-DIR-R-002,code,0,1.0,0.6,1.0,0.8667,0.0026
+SLB-CRE-DIR-R-002,"code, minimal prompt",0,0.4898,0.6,1.0,0.6966,0.0024
+SLB-CRE-DIR-R-002,code + text view,0,1.0,0.6,1.0,0.8667,0.0037
+SLB-CRE-DIR-R-002,direct,0,1.0,0.9,1.0,0.9667,0.0041
+SLB-CRE-DIR-R-002,"direct, no feedback",0,1.0,0.9,1.0,0.9667,0.0075
+SLB-CRE-DIR-R-002,direct + graph,0,1.0,0.9,1.0,0.9667,0.0099
+SLB-CRE-DIR-R-004,code,0,1.0,0.5556,1.0,0.8519,0.0075
+SLB-CRE-DIR-R-004,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.0052
+SLB-CRE-DIR-R-004,code + text view,0,1.0,0.5556,1.0,0.8519,0.0069
+SLB-CRE-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.0079
+SLB-CRE-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0078
+SLB-CRE-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0072
+SLB-CRE-SPA-A-001,code,0,1.0,1.0,0.7667,0.9222,0.0028
+SLB-CRE-SPA-A-001,"code, minimal prompt",0,1.0,1.0,0.7667,0.9222,0.0027
+SLB-CRE-SPA-A-001,code + text view,0,1.0,1.0,0.7667,0.9222,0.0024
+SLB-CRE-SPA-A-001,direct,0,0.0,0.0,0.0,0.0,0.0014
+SLB-CRE-SPA-A-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0014
+SLB-CRE-SPA-A-001,direct + graph,0,0.0,0.0,0.0,0.0,0.0018
+SLB-CRE-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.003
+SLB-CRE-SPA-A-002,"code, minimal prompt",0,1.0,0.6667,1.0,0.8889,0.0044
+SLB-CRE-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0042
+SLB-CRE-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0011
+SLB-CRE-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-CRE-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-CRE-SPA-A-003,code,0,1.0,0.625,0.3,0.6417,0.0026
+SLB-CRE-SPA-A-003,"code, minimal prompt",0,1.0,0.5,0.3,0.6,0.0041
+SLB-CRE-SPA-A-003,code + text view,0,1.0,0.625,0.3,0.6417,0.005
+SLB-CRE-SPA-A-003,direct,0,0.0,0.0,0.0,0.0,0.0013
+SLB-CRE-SPA-A-003,"direct, no feedback",0,1.0,1.0,0.3,0.7667,0.0014
+SLB-CRE-SPA-A-003,direct + graph,0,1.0,1.0,0.3,0.7667,0.0014
+SLB-CRE-SPA-R-001,code,0,1.0,0.5,1.0,0.8333,0.004
+SLB-CRE-SPA-R-001,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.0042
+SLB-CRE-SPA-R-001,code + text view,0,1.0,0.5556,0.3,0.6185,0.0073
+SLB-CRE-SPA-R-001,direct,0,0.0,0.0,0.0,0.0,0.0036
+SLB-CRE-SPA-R-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0035
+SLB-CRE-SPA-R-001,direct + graph,0,0.0,0.0,0.0,0.0,0.0044
+SLB-CRE-SPA-R-002,code,0,1.0,0.5,1.0,0.8333,0.0099
+SLB-CRE-SPA-R-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0049
+SLB-CRE-SPA-R-002,code + text view,0,0.9752,0.5,1.0,0.8251,0.0074
+SLB-CRE-SPA-R-002,direct,0,0.0,0.0,0.0,0.0,0.0077
+SLB-CRE-SPA-R-002,"direct, no feedback",0,0.9752,0.9,1.0,0.9584,0.0134
+SLB-CRE-SPA-R-002,direct + graph,0,0.9752,0.9,1.0,0.9584,0.0063
+SLB-CRE-SPA-R-003,code,0,1.0,0.5,0.3,0.6,0.0037
+SLB-CRE-SPA-R-003,"code, minimal prompt",0,1.0,0.55,0.3,0.6167,0.0044
+SLB-CRE-SPA-R-003,code + text view,0,1.0,0.55,0.3,0.6167,0.0069
+SLB-CRE-SPA-R-003,direct,0,1.0,1.0,0.65,0.8833,0.0034
+SLB-CRE-SPA-R-003,"direct, no feedback",0,1.0,1.0,0.65,0.8833,0.0051
+SLB-CRE-SPA-R-003,direct + graph,0,0.0,0.0,0.0,0.0,0.0041
+SLB-CRE-SPA-R-004,code,0,1.0,0.5556,0.65,0.7352,0.0022
+SLB-CRE-SPA-R-004,"code, minimal prompt",0,1.0,0.5556,0.65,0.7352,0.0033
+SLB-CRE-SPA-R-004,code + text view,0,1.0,0.6111,0.65,0.7537,0.0083
+SLB-CRE-SPA-R-004,direct,0,0.0,0.0,0.0,0.0,0.0092
+SLB-CRE-SPA-R-004,"direct, no feedback",0,1.0,1.0,0.86,0.9533,0.0094
+SLB-CRE-SPA-R-004,direct + graph,0,0.0,0.0,0.0,0.0,0.0132
+SLB-CRE-TOP-A-001,code,0,1.0,1.0,0.7667,0.9222,0.0031
+SLB-CRE-TOP-A-001,"code, minimal prompt",0,1.0,1.0,0.7667,0.9222,0.0037
+SLB-CRE-TOP-A-001,code + text view,0,1.0,1.0,0.7667,0.9222,0.0038
+SLB-CRE-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0017
+SLB-CRE-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+SLB-CRE-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-CRE-TOP-A-002,code,0,0.0,0.0,0.0,0.0,0.0039
+SLB-CRE-TOP-A-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0026
+SLB-CRE-TOP-A-002,code + text view,0,0.0,0.0,0.0,0.0,0.0035
+SLB-CRE-TOP-A-002,direct,0,0.0,0.0,0.0,0.0,0.0012
+SLB-CRE-TOP-A-002,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0012
+SLB-CRE-TOP-A-002,direct + graph,0,0.0,0.0,0.0,0.0,0.0013
+SLB-CRE-TOP-A-004,code,0,1.0,0.6111,0.7667,0.7926,0.0051
+SLB-CRE-TOP-A-004,"code, minimal prompt",0,1.0,0.6667,0.7667,0.8111,0.0062
+SLB-CRE-TOP-A-004,code + text view,0,0.0,0.0,0.0,0.0,0.0058
+SLB-CRE-TOP-A-004,direct,0,1.0,1.0,0.65,0.8833,0.0021
+SLB-CRE-TOP-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+SLB-CRE-TOP-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+SLB-CRE-TOP-R-001,code,0,1.0,0.5,1.0,0.8333,0.0047
+SLB-CRE-TOP-R-001,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.0037
+SLB-CRE-TOP-R-001,code + text view,0,1.0,0.5556,1.0,0.8519,0.0068
+SLB-CRE-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0068
+SLB-CRE-TOP-R-001,"direct, no feedback",0,1.0,0.6667,1.0,0.8889,0.0093
+SLB-CRE-TOP-R-001,direct + graph,0,1.0,0.6667,1.0,0.8889,0.0042
+SLB-CRE-TOP-R-002,code,0,0.9834,0.5,1.0,0.8278,0.0034
+SLB-CRE-TOP-R-002,"code, minimal prompt",0,0.9834,0.5,1.0,0.8278,0.0025
+SLB-CRE-TOP-R-002,code + text view,0,0.9834,0.6,1.0,0.8611,0.0031
+SLB-CRE-TOP-R-002,direct,0,0.9796,0.9,1.0,0.9599,0.0044
+SLB-CRE-TOP-R-002,"direct, no feedback",0,0.9796,0.9,1.0,0.9599,0.0072
+SLB-CRE-TOP-R-002,direct + graph,0,0.9796,0.9,1.0,0.9599,0.0058
+SLB-CRE-TOP-R-003,code,0,1.0,0.55,0.3,0.6167,0.0053
+SLB-CRE-TOP-R-003,"code, minimal prompt",0,1.0,0.55,0.3,0.6167,0.0067
+SLB-CRE-TOP-R-003,code + text view,0,1.0,0.55,0.3,0.6167,0.0069
+SLB-CRE-TOP-R-003,direct,0,1.0,1.0,0.65,0.8833,0.0066
+SLB-CRE-TOP-R-003,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0052
+SLB-CRE-TOP-R-003,direct + graph,0,0.0,0.0,0.0,0.0,0.0042
+SLB-CRE-TOP-R-004,code,0,1.0,0.5556,0.3,0.6185,0.0057
+SLB-CRE-TOP-R-004,"code, minimal prompt",0,1.0,0.5556,0.5333,0.6963,0.0056
+SLB-CRE-TOP-R-004,code + text view,0,0.0,0.0,0.0,0.0,0.0155
+SLB-CRE-TOP-R-004,direct,0,0.0,0.0,0.0,0.0,0.0071
+SLB-CRE-TOP-R-004,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0094
+SLB-CRE-TOP-R-004,direct + graph,0,0.0,0.0,0.0,0.0,0.0094
+SLB-DEL-DIR-A-001,code,1,1.0,1.0,1.0,1.0,0.0022
+SLB-DEL-DIR-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-DIR-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0023
+SLB-DEL-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-DEL-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+SLB-DEL-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0012
+SLB-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-DIR-A-003,code,1,1.0,1.0,1.0,1.0,0.0013
+SLB-DEL-DIR-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-DIR-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-DIR-A-004,code,1,1.0,1.0,1.0,1.0,0.0023
+SLB-DEL-DIR-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0013
+SLB-DEL-DIR-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0035
+SLB-DEL-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0018
+SLB-DEL-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0025
+SLB-DEL-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0039
+SLB-DEL-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0021
+SLB-DEL-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0055
+SLB-DEL-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0038
+SLB-DEL-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0054
+SLB-DEL-DIR-R-003,code,1,1.0,1.0,1.0,1.0,0.0013
+SLB-DEL-DIR-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0026
+SLB-DEL-DIR-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0021
+SLB-DEL-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0012
+SLB-DEL-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-DEL-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0015
+SLB-DEL-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0012
+SLB-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0007
+SLB-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-SPA-A-003,code,1,1.0,1.0,1.0,1.0,0.0021
+SLB-DEL-SPA-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0029
+SLB-DEL-SPA-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0014
+SLB-DEL-SPA-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-DEL-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-SPA-A-004,code,1,1.0,1.0,1.0,1.0,0.002
+SLB-DEL-SPA-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+SLB-DEL-SPA-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0013
+SLB-DEL-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0024
+SLB-DEL-SPA-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0021
+SLB-DEL-SPA-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.004
+SLB-DEL-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0028
+SLB-DEL-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0029
+SLB-DEL-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0035
+SLB-DEL-SPA-R-003,code,1,1.0,1.0,1.0,1.0,0.0033
+SLB-DEL-SPA-R-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0037
+SLB-DEL-SPA-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0074
+SLB-DEL-SPA-R-003,direct,1,1.0,1.0,1.0,1.0,0.0035
+SLB-DEL-SPA-R-003,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0032
+SLB-DEL-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.005
+SLB-DEL-SPA-R-004,code,1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-SPA-R-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0024
+SLB-DEL-SPA-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0055
+SLB-DEL-SPA-R-004,direct,1,1.0,1.0,1.0,1.0,0.0067
+SLB-DEL-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0062
+SLB-DEL-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0064
+SLB-DEL-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-TOP-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.001
+SLB-DEL-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0014
+SLB-DEL-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0009
+SLB-DEL-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0011
+SLB-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0007
+SLB-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0008
+SLB-DEL-TOP-A-003,code,1,1.0,1.0,1.0,1.0,0.0022
+SLB-DEL-TOP-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0022
+SLB-DEL-TOP-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.0018
+SLB-DEL-TOP-A-003,direct,1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-TOP-A-003,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0015
+SLB-DEL-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+SLB-DEL-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0016
+SLB-DEL-TOP-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0041
+SLB-DEL-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0028
+SLB-DEL-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0028
+SLB-DEL-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0035
+SLB-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0013
+SLB-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+SLB-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+SLB-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0037
+SLB-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0077
+SLB-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0049
+SLB-DEL-TOP-R-003,code,1,1.0,1.0,1.0,1.0,0.002
+SLB-DEL-TOP-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0066
+SLB-DEL-TOP-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0047
+SLB-DEL-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0038
+SLB-DEL-TOP-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0033
+SLB-DEL-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0045
+SLB-DEL-TOP-R-004,code,1,1.0,1.0,1.0,1.0,0.0026
+SLB-DEL-TOP-R-004,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0012
+SLB-DEL-TOP-R-004,code + text view,1,1.0,1.0,1.0,1.0,0.0062
+SLB-DEL-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.0068
+SLB-DEL-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0088
+SLB-DEL-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0068
+SLB-UPD-DIR-A-001,code,1,1.0,1.0,1.0,1.0,0.0022
+SLB-UPD-DIR-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.004
+SLB-UPD-DIR-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+SLB-UPD-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.001
+SLB-UPD-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0015
+SLB-UPD-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0026
+SLB-UPD-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0025
+SLB-UPD-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0009
+SLB-UPD-DIR-A-003,code,0,1.0,0.7222,1.0,0.9074,0.0019
+SLB-UPD-DIR-A-003,"code, minimal prompt",0,1.0,0.7222,1.0,0.9074,0.0024
+SLB-UPD-DIR-A-003,code + text view,0,1.0,0.7222,1.0,0.9074,0.0029
+SLB-UPD-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+SLB-UPD-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.001
+SLB-UPD-DIR-A-004,code,1,1.0,1.0,1.0,1.0,0.0045
+SLB-UPD-DIR-A-004,"code, minimal prompt",0,1.0,1.0,0.5,0.8333,0.0016
+SLB-UPD-DIR-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.003
+SLB-UPD-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+SLB-UPD-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0016
+SLB-UPD-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0055
+SLB-UPD-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0032
+SLB-UPD-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0051
+SLB-UPD-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0039
+SLB-UPD-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0014
+SLB-UPD-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0025
+SLB-UPD-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0054
+SLB-UPD-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0041
+SLB-UPD-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0073
+SLB-UPD-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0053
+SLB-UPD-DIR-R-003,code,1,1.0,1.0,1.0,1.0,0.0015
+SLB-UPD-DIR-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0024
+SLB-UPD-DIR-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0025
+SLB-UPD-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0013
+SLB-UPD-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+SLB-UPD-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-UPD-DIR-R-004,code,0,1.0,1.0,0.86,0.9533,0.0024
+SLB-UPD-DIR-R-004,"code, minimal prompt",0,1.0,1.0,0.86,0.9533,0.0023
+SLB-UPD-DIR-R-004,code + text view,0,1.0,1.0,0.86,0.9533,0.009
+SLB-UPD-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.0051
+SLB-UPD-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0079
+SLB-UPD-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0064
+SLB-UPD-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0022
+SLB-UPD-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0034
+SLB-UPD-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0038
+SLB-UPD-SPA-A-001,direct,0,0.8659,1.0,0.3,0.722,0.0009
+SLB-UPD-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-SPA-A-001,direct + graph,0,0.8659,1.0,0.3,0.722,0.001
+SLB-UPD-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.0021
+SLB-UPD-SPA-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0019
+SLB-UPD-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0027
+SLB-UPD-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+SLB-UPD-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-SPA-A-003,code,0,1.0,0.7222,1.0,0.9074,0.0023
+SLB-UPD-SPA-A-003,"code, minimal prompt",0,1.0,0.7222,1.0,0.9074,0.0033
+SLB-UPD-SPA-A-003,code + text view,0,1.0,0.7222,1.0,0.9074,0.0035
+SLB-UPD-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0017
+SLB-UPD-SPA-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+SLB-UPD-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+SLB-UPD-SPA-A-004,code,1,1.0,1.0,1.0,1.0,0.0029
+SLB-UPD-SPA-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0043
+SLB-UPD-SPA-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0031
+SLB-UPD-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0015
+SLB-UPD-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+SLB-UPD-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0018
+SLB-UPD-SPA-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0031
+SLB-UPD-SPA-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0031
+SLB-UPD-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0034
+SLB-UPD-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0031
+SLB-UPD-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+SLB-UPD-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.007
+SLB-UPD-SPA-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0051
+SLB-UPD-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.009
+SLB-UPD-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0043
+SLB-UPD-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0125
+SLB-UPD-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0053
+SLB-UPD-SPA-R-003,code,1,1.0,1.0,1.0,1.0,0.0031
+SLB-UPD-SPA-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0073
+SLB-UPD-SPA-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0056
+SLB-UPD-SPA-R-003,direct,0,0.1385,1.0,1.0,0.7128,0.0065
+SLB-UPD-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0073
+SLB-UPD-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+SLB-UPD-SPA-R-004,code,0,1.0,1.0,0.86,0.9533,0.0029
+SLB-UPD-SPA-R-004,"code, minimal prompt",0,1.0,1.0,0.6457,0.8819,0.0061
+SLB-UPD-SPA-R-004,code + text view,0,1.0,1.0,0.86,0.9533,0.0098
+SLB-UPD-SPA-R-004,direct,0,0.0,0.0,1.0,0.3333,0.0089
+SLB-UPD-SPA-R-004,"direct, no feedback",0,0.0,0.0,1.0,0.3333,0.0074
+SLB-UPD-SPA-R-004,direct + graph,0,0.0,0.0,1.0,0.3333,0.0067
+SLB-UPD-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0024
+SLB-UPD-TOP-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0033
+SLB-UPD-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0023
+SLB-UPD-TOP-A-001,direct,0,0.8659,1.0,0.3,0.722,0.0009
+SLB-UPD-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-TOP-A-001,direct + graph,0,0.8659,1.0,0.3,0.722,0.0011
+SLB-UPD-TOP-A-003,code,0,1.0,0.7222,1.0,0.9074,0.0043
+SLB-UPD-TOP-A-003,"code, minimal prompt",0,1.0,0.7222,1.0,0.9074,0.005
+SLB-UPD-TOP-A-003,code + text view,0,1.0,0.7222,1.0,0.9074,0.005
+SLB-UPD-TOP-A-003,direct,1,1.0,1.0,1.0,1.0,0.0017
+SLB-UPD-TOP-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0019
+SLB-UPD-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+SLB-UPD-TOP-A-004,code,0,0.0,0.0,1.0,0.3333,0.0029
+SLB-UPD-TOP-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.003
+SLB-UPD-TOP-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.009
+SLB-UPD-TOP-A-004,direct,1,1.0,1.0,1.0,1.0,0.001
+SLB-UPD-TOP-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+SLB-UPD-TOP-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+SLB-UPD-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0028
+SLB-UPD-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0039
+SLB-UPD-TOP-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0056
+SLB-UPD-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0033
+SLB-UPD-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0053
+SLB-UPD-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0041
+SLB-UPD-TOP-R-003,code,1,1.0,1.0,1.0,1.0,0.004
+SLB-UPD-TOP-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0042
+SLB-UPD-TOP-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0051
+SLB-UPD-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0035
+SLB-UPD-TOP-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0036
+SLB-UPD-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+SLB-UPD-TOP-R-004,code,0,1.0,1.0,0.86,0.9533,0.0045
+SLB-UPD-TOP-R-004,"code, minimal prompt",0,1.0,1.0,0.86,0.9533,0.0041
+SLB-UPD-TOP-R-004,code + text view,0,1.0,1.0,0.86,0.9533,0.0068
+SLB-UPD-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.0055
+SLB-UPD-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0071
+SLB-UPD-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0064
+WAL-CRE-DIR-A-002,code,0,1.0,0.5556,1.0,0.8519,0.0094
+WAL-CRE-DIR-A-002,"code, minimal prompt",0,0.9541,0.6111,1.0,0.8551,0.0053
+WAL-CRE-DIR-A-002,code + text view,0,1.0,0.5556,1.0,0.8519,0.0075
+WAL-CRE-DIR-A-002,direct,0,0.9541,1.0,1.0,0.9847,0.0019
+WAL-CRE-DIR-A-002,"direct, no feedback",0,0.9541,1.0,1.0,0.9847,0.0018
+WAL-CRE-DIR-A-002,direct + graph,0,0.9541,1.0,1.0,0.9847,0.0023
+WAL-CRE-DIR-A-003,code,0,1.0,0.6667,1.0,0.8889,0.0065
+WAL-CRE-DIR-A-003,"code, minimal prompt",0,1.0,0.5556,1.0,0.8519,0.0047
+WAL-CRE-DIR-A-003,code + text view,0,1.0,0.5556,1.0,0.8519,0.011
+WAL-CRE-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0018
+WAL-CRE-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.002
+WAL-CRE-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+WAL-CRE-DIR-A-004,code,0,1.0,0.5556,1.0,0.8519,0.0097
+WAL-CRE-DIR-A-004,"code, minimal prompt",0,0.8689,0.5556,0.72,0.7148,0.0041
+WAL-CRE-DIR-A-004,code + text view,0,1.0,0.5556,1.0,0.8519,0.0076
+WAL-CRE-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0021
+WAL-CRE-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+WAL-CRE-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0032
+WAL-CRE-DIR-R-001,code,0,1.0,0.55,1.0,0.85,0.0124
+WAL-CRE-DIR-R-001,"code, minimal prompt",0,1.0,0.6,1.0,0.8667,0.0096
+WAL-CRE-DIR-R-001,code + text view,0,1.0,0.7,1.0,0.9,0.0164
+WAL-CRE-DIR-R-001,direct,0,0.8604,1.0,1.0,0.9535,0.0059
+WAL-CRE-DIR-R-001,"direct, no feedback",0,0.8604,1.0,1.0,0.9535,0.0055
+WAL-CRE-DIR-R-001,direct + graph,0,0.8604,1.0,1.0,0.9535,0.0067
+WAL-CRE-DIR-R-004,code,0,1.0,0.6111,1.0,0.8704,0.0119
+WAL-CRE-DIR-R-004,"code, minimal prompt",0,1.0,0.5,1.0,0.8333,0.0036
+WAL-CRE-DIR-R-004,code + text view,0,1.0,0.6111,1.0,0.8704,0.0134
+WAL-CRE-DIR-R-004,direct,1,1.0,1.0,1.0,1.0,0.0057
+WAL-CRE-DIR-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0058
+WAL-CRE-DIR-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0061
+WAL-CRE-SPA-A-001,code,0,0.9541,0.5556,0.5333,0.681,0.0046
+WAL-CRE-SPA-A-001,"code, minimal prompt",0,0.9541,0.5,0.5333,0.6625,0.0048
+WAL-CRE-SPA-A-001,code + text view,0,0.0,0.0,0.0,0.0,0.0046
+WAL-CRE-SPA-A-001,direct,0,0.0,0.0,0.0,0.0,0.0015
+WAL-CRE-SPA-A-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0016
+WAL-CRE-SPA-A-001,direct + graph,0,0.9541,0.9444,1.0,0.9662,0.0017
+WAL-CRE-SPA-A-002,code,0,1.0,0.5,0.5333,0.6778,0.0036
+WAL-CRE-SPA-A-002,"code, minimal prompt",0,1.0,0.5,0.5333,0.6778,0.0039
+WAL-CRE-SPA-A-002,code + text view,0,1.0,0.5556,0.5333,0.6963,0.0035
+WAL-CRE-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0013
+WAL-CRE-SPA-A-002,"direct, no feedback",0,1.0,0.9444,1.0,0.9815,0.0015
+WAL-CRE-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+WAL-CRE-SPA-A-003,code,0,0.9204,0.5556,0.5333,0.6698,0.007
+WAL-CRE-SPA-A-003,"code, minimal prompt",0,1.0,0.6111,0.5333,0.7148,0.0046
+WAL-CRE-SPA-A-003,code + text view,0,0.9203,0.5556,0.5333,0.6697,0.0065
+WAL-CRE-SPA-A-003,direct,0,0.9205,1.0,1.0,0.9735,0.0019
+WAL-CRE-SPA-A-003,"direct, no feedback",0,0.9205,1.0,1.0,0.9735,0.0017
+WAL-CRE-SPA-A-003,direct + graph,0,0.9205,1.0,1.0,0.9735,0.0017
+WAL-CRE-SPA-A-004,code,0,1.0,0.5,0.475,0.6583,0.007
+WAL-CRE-SPA-A-004,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0043
+WAL-CRE-SPA-A-004,code + text view,0,0.9889,0.5,0.475,0.6546,0.0095
+WAL-CRE-SPA-A-004,direct,0,0.9026,0.7222,0.8833,0.8361,0.0022
+WAL-CRE-SPA-A-004,"direct, no feedback",0,0.9026,0.7222,0.8833,0.8361,0.0021
+WAL-CRE-SPA-A-004,direct + graph,0,0.9026,0.7222,0.8833,0.8361,0.0031
+WAL-CRE-SPA-R-002,code,0,1.0,0.5556,0.5333,0.6963,0.0064
+WAL-CRE-SPA-R-002,"code, minimal prompt",0,0.9637,0.5,0.5333,0.6657,0.0048
+WAL-CRE-SPA-R-002,code + text view,0,0.8411,0.5556,0.5333,0.6433,0.0118
+WAL-CRE-SPA-R-002,direct,0,0.8412,1.0,0.9222,0.9211,0.0123
+WAL-CRE-SPA-R-002,"direct, no feedback",0,0.8412,1.0,1.0,0.9471,0.0125
+WAL-CRE-SPA-R-002,direct + graph,0,0.8418,1.0,0.9222,0.9213,0.0023
+WAL-CRE-SPA-R-003,code,0,0.9151,0.55,0.5333,0.6661,0.0059
+WAL-CRE-SPA-R-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0052
+WAL-CRE-SPA-R-003,code + text view,0,0.9151,0.6,0.5333,0.6828,0.0102
+WAL-CRE-SPA-R-003,direct,0,0.9151,1.0,1.0,0.9717,0.0053
+WAL-CRE-SPA-R-003,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0052
+WAL-CRE-SPA-R-003,direct + graph,0,0.9151,1.0,1.0,0.9717,0.0041
+WAL-CRE-SPA-R-004,code,0,1.0,0.8333,0.475,0.7694,0.0054
+WAL-CRE-SPA-R-004,"code, minimal prompt",0,1.0,0.6111,0.475,0.6954,0.006
+WAL-CRE-SPA-R-004,code + text view,0,1.0,0.6111,0.475,0.6954,0.0117
+WAL-CRE-SPA-R-004,direct,0,0.8689,1.0,0.9462,0.9384,0.0046
+WAL-CRE-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0068
+WAL-CRE-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0061
+WAL-CRE-TOP-A-001,code,0,1.0,0.5,0.5333,0.6778,0.0031
+WAL-CRE-TOP-A-001,"code, minimal prompt",0,1.0,0.5,0.5333,0.6778,0.0044
+WAL-CRE-TOP-A-001,code + text view,0,1.0,0.5,0.5333,0.6778,0.0033
+WAL-CRE-TOP-A-001,direct,0,1.0,0.9444,1.0,0.9815,0.0012
+WAL-CRE-TOP-A-001,"direct, no feedback",0,1.0,0.9444,1.0,0.9815,0.0015
+WAL-CRE-TOP-A-001,direct + graph,0,0.9768,0.8889,1.0,0.9552,0.0014
+WAL-CRE-TOP-A-002,code,0,1.0,0.5556,0.5333,0.6963,0.0039
+WAL-CRE-TOP-A-002,"code, minimal prompt",0,1.0,0.5,0.825,0.775,0.0041
+WAL-CRE-TOP-A-002,code + text view,0,1.0,0.5,0.5333,0.6778,0.0028
+WAL-CRE-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0012
+WAL-CRE-TOP-A-002,"direct, no feedback",0,0.9768,0.8889,1.0,0.9552,0.0014
+WAL-CRE-TOP-A-002,direct + graph,0,0.9768,0.8889,1.0,0.9552,0.0018
+WAL-CRE-TOP-A-003,code,0,1.0,0.5556,0.5333,0.6963,0.0039
+WAL-CRE-TOP-A-003,"code, minimal prompt",0,1.0,0.5,0.5333,0.6778,0.009
+WAL-CRE-TOP-A-003,code + text view,0,1.0,0.5556,0.5333,0.6963,0.0035
+WAL-CRE-TOP-A-003,direct,0,0.965,0.8889,1.0,0.9513,0.0013
+WAL-CRE-TOP-A-003,"direct, no feedback",0,0.965,0.8889,1.0,0.9513,0.0014
+WAL-CRE-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+WAL-CRE-TOP-R-001,code,0,1.0,0.6,0.5333,0.7111,0.0088
+WAL-CRE-TOP-R-001,"code, minimal prompt",0,1.0,0.5,0.5333,0.6778,0.009
+WAL-CRE-TOP-R-001,code + text view,0,0.0,0.0,0.0,0.0,0.005
+WAL-CRE-TOP-R-001,direct,0,0.9276,0.7,1.0,0.8759,0.0062
+WAL-CRE-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0081
+WAL-CRE-TOP-R-001,direct + graph,0,0.916,0.65,1.0,0.8553,0.0042
+WAL-CRE-TOP-R-002,code,0,1.0,0.5,0.5333,0.6775,0.0046
+WAL-CRE-TOP-R-002,"code, minimal prompt",0,1.0,0.6111,0.5333,0.7146,0.0062
+WAL-CRE-TOP-R-002,code + text view,0,1.0,0.6111,0.825,0.812,0.0133
+WAL-CRE-TOP-R-002,direct,0,1.0,1.0,1.0,1.0,0.0066
+WAL-CRE-TOP-R-002,"direct, no feedback",0,1.0,1.0,1.0,1.0,0.0114
+WAL-CRE-TOP-R-002,direct + graph,0,1.0,1.0,0.9222,0.9738,0.0068
+WAL-CRE-TOP-R-003,code,0,1.0,0.55,0.5333,0.6944,0.0066
+WAL-CRE-TOP-R-003,"code, minimal prompt",0,1.0,0.5,0.5333,0.6778,0.0039
+WAL-CRE-TOP-R-003,code + text view,0,1.0,0.6,0.5333,0.7111,0.0081
+WAL-CRE-TOP-R-003,direct,0,1.0,1.0,1.0,1.0,0.003
+WAL-CRE-TOP-R-003,"direct, no feedback",0,1.0,1.0,1.0,1.0,0.0048
+WAL-CRE-TOP-R-003,direct + graph,0,1.0,1.0,1.0,1.0,0.0063
+WAL-CRE-TOP-R-004,code,0,1.0,0.6111,0.475,0.6954,0.0064
+WAL-CRE-TOP-R-004,"code, minimal prompt",0,0.9745,0.5556,0.475,0.6683,0.0057
+WAL-CRE-TOP-R-004,code + text view,0,1.0,0.6111,0.475,0.6954,0.01
+WAL-CRE-TOP-R-004,direct,0,0.9455,1.0,0.9462,0.9639,0.0058
+WAL-CRE-TOP-R-004,"direct, no feedback",0,1.0,1.0,1.0,1.0,0.0065
+WAL-CRE-TOP-R-004,direct + graph,0,1.0,1.0,1.0,1.0,0.0038
+WAL-DEL-DIR-A-001,code,0,1.0,1.0,0.72,0.9067,0.0033
+WAL-DEL-DIR-A-001,"code, minimal prompt",0,1.0,1.0,0.72,0.9067,0.0031
+WAL-DEL-DIR-A-001,code + text view,0,1.0,1.0,0.6652,0.8884,0.0036
+WAL-DEL-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0023
+WAL-DEL-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0019
+WAL-DEL-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0019
+WAL-DEL-DIR-A-002,code,0,1.0,1.0,0.6889,0.8963,0.0017
+WAL-DEL-DIR-A-002,"code, minimal prompt",0,1.0,1.0,0.6889,0.8963,0.0013
+WAL-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0036
+WAL-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0012
+WAL-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+WAL-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+WAL-DEL-DIR-A-003,code,1,1.0,1.0,1.0,1.0,0.002
+WAL-DEL-DIR-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0028
+WAL-DEL-DIR-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.004
+WAL-DEL-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0011
+WAL-DEL-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+WAL-DEL-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+WAL-DEL-DIR-A-004,code,1,1.0,1.0,1.0,1.0,0.0055
+WAL-DEL-DIR-A-004,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0043
+WAL-DEL-DIR-A-004,code + text view,1,1.0,1.0,1.0,1.0,0.0046
+WAL-DEL-DIR-A-004,direct,1,1.0,1.0,1.0,1.0,0.0019
+WAL-DEL-DIR-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+WAL-DEL-DIR-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+WAL-DEL-DIR-R-001,code,0,1.0,1.0,0.825,0.9417,0.0039
+WAL-DEL-DIR-R-001,"code, minimal prompt",0,1.0,1.0,0.825,0.9417,0.0019
+WAL-DEL-DIR-R-001,code + text view,0,1.0,1.0,0.825,0.9417,0.0114
+WAL-DEL-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0049
+WAL-DEL-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0054
+WAL-DEL-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+WAL-DEL-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0042
+WAL-DEL-DIR-R-002,"code, minimal prompt",0,1.0,1.0,0.4795,0.8265,0.0056
+WAL-DEL-DIR-R-002,code + text view,0,1.0,1.0,0.4892,0.8297,0.0063
+WAL-DEL-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0114
+WAL-DEL-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0106
+WAL-DEL-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0024
+WAL-DEL-DIR-R-003,code,1,1.0,1.0,1.0,1.0,0.0055
+WAL-DEL-DIR-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0051
+WAL-DEL-DIR-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0094
+WAL-DEL-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0034
+WAL-DEL-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0081
+WAL-DEL-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0042
+WAL-DEL-SPA-A-001,code,1,1.0,1.0,1.0,1.0,0.0025
+WAL-DEL-SPA-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0016
+WAL-DEL-SPA-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0017
+WAL-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0012
+WAL-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+WAL-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WAL-DEL-SPA-A-002,code,1,1.0,1.0,1.0,1.0,0.0026
+WAL-DEL-SPA-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0028
+WAL-DEL-SPA-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0014
+WAL-DEL-SPA-A-002,direct,1,1.0,1.0,1.0,1.0,0.0011
+WAL-DEL-SPA-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+WAL-DEL-SPA-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WAL-DEL-SPA-A-003,code,1,1.0,1.0,1.0,1.0,0.0035
+WAL-DEL-SPA-A-003,"code, minimal prompt",0,0.0,0.0,0.1167,0.0389,0.0022
+WAL-DEL-SPA-A-003,code + text view,1,1.0,1.0,1.0,1.0,0.002
+WAL-DEL-SPA-A-003,direct,0,0.0,0.0,0.1,0.0333,0.0013
+WAL-DEL-SPA-A-003,"direct, no feedback",0,0.0,0.0,0.1,0.0333,0.0011
+WAL-DEL-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+WAL-DEL-SPA-A-004,code,0,1.0,1.0,0.86,0.9533,0.0012
+WAL-DEL-SPA-A-004,"code, minimal prompt",0,1.0,1.0,0.86,0.9533,0.0018
+WAL-DEL-SPA-A-004,code + text view,0,1.0,1.0,0.86,0.9533,0.0018
+WAL-DEL-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0013
+WAL-DEL-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+WAL-DEL-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WAL-DEL-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0062
+WAL-DEL-SPA-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0031
+WAL-DEL-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0082
+WAL-DEL-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0061
+WAL-DEL-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0066
+WAL-DEL-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0068
+WAL-DEL-SPA-R-003,code,0,1.0,1.0,0.7941,0.9314,0.0043
+WAL-DEL-SPA-R-003,"code, minimal prompt",0,1.0,1.0,0.7941,0.9314,0.0052
+WAL-DEL-SPA-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0076
+WAL-DEL-SPA-R-003,direct,1,1.0,1.0,1.0,1.0,0.0071
+WAL-DEL-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0082
+WAL-DEL-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0055
+WAL-DEL-SPA-R-004,code,0,1.0,1.0,0.86,0.9533,0.0022
+WAL-DEL-SPA-R-004,"code, minimal prompt",0,1.0,1.0,0.86,0.9533,0.002
+WAL-DEL-SPA-R-004,code + text view,0,1.0,1.0,0.86,0.9533,0.0076
+WAL-DEL-SPA-R-004,direct,1,1.0,1.0,1.0,1.0,0.0055
+WAL-DEL-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.005
+WAL-DEL-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0049
+WAL-DEL-TOP-A-001,code,1,1.0,1.0,1.0,1.0,0.0026
+WAL-DEL-TOP-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0018
+WAL-DEL-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0029
+WAL-DEL-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0016
+WAL-DEL-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+WAL-DEL-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+WAL-DEL-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0022
+WAL-DEL-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0029
+WAL-DEL-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0019
+WAL-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.001
+WAL-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0009
+WAL-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+WAL-DEL-TOP-R-001,code,0,1.0,1.0,0.825,0.9417,0.003
+WAL-DEL-TOP-R-001,"code, minimal prompt",0,1.0,1.0,0.825,0.9417,0.0019
+WAL-DEL-TOP-R-001,code + text view,0,1.0,1.0,0.825,0.9417,0.0028
+WAL-DEL-TOP-R-001,direct,0,0.0,0.0,0.0667,0.0222,0.0065
+WAL-DEL-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0089
+WAL-DEL-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+WAL-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0022
+WAL-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0027
+WAL-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0085
+WAL-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0066
+WAL-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0061
+WAL-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0059
+WAL-DEL-TOP-R-003,code,0,1.0,1.0,0.7941,0.9314,0.0041
+WAL-DEL-TOP-R-003,"code, minimal prompt",0,1.0,1.0,0.7941,0.9314,0.0034
+WAL-DEL-TOP-R-003,code + text view,0,1.0,1.0,0.9667,0.9889,0.0086
+WAL-DEL-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0062
+WAL-DEL-TOP-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0077
+WAL-DEL-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0017
+WAL-DEL-TOP-R-004,code,0,1.0,1.0,0.86,0.9533,0.0021
+WAL-DEL-TOP-R-004,"code, minimal prompt",0,1.0,1.0,0.107,0.7023,0.0015
+WAL-DEL-TOP-R-004,code + text view,0,1.0,1.0,0.86,0.9533,0.0047
+WAL-DEL-TOP-R-004,direct,1,1.0,1.0,1.0,1.0,0.004
+WAL-DEL-TOP-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0036
+WAL-DEL-TOP-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0021
+WAL-UPD-DIR-A-001,code,1,1.0,1.0,1.0,1.0,0.0053
+WAL-UPD-DIR-A-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0051
+WAL-UPD-DIR-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0055
+WAL-UPD-DIR-A-001,direct,0,1.0,1.0,1.0,1.0,0.0016
+WAL-UPD-DIR-A-001,"direct, no feedback",0,1.0,1.0,1.0,1.0,0.0021
+WAL-UPD-DIR-A-001,direct + graph,0,1.0,1.0,1.0,1.0,0.0019
+WAL-UPD-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0022
+WAL-UPD-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0026
+WAL-UPD-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0024
+WAL-UPD-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0013
+WAL-UPD-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+WAL-UPD-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+WAL-UPD-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0042
+WAL-UPD-DIR-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0037
+WAL-UPD-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0091
+WAL-UPD-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0037
+WAL-UPD-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0079
+WAL-UPD-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0039
+WAL-UPD-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0019
+WAL-UPD-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0028
+WAL-UPD-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0085
+WAL-UPD-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0063
+WAL-UPD-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0108
+WAL-UPD-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0059
+WAL-UPD-DIR-R-003,code,0,1.0,0.75,1.0,0.9167,0.0048
+WAL-UPD-DIR-R-003,"code, minimal prompt",0,1.0,0.75,1.0,0.9167,0.0071
+WAL-UPD-DIR-R-003,code + text view,0,1.0,0.7,1.0,0.9,0.0135
+WAL-UPD-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0031
+WAL-UPD-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0052
+WAL-UPD-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.004
+WAL-UPD-DIR-R-004,code,0,1.0,1.0,0.3,0.7667,0.0024
+WAL-UPD-DIR-R-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0027
+WAL-UPD-DIR-R-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0071
+WAL-UPD-DIR-R-004,direct,0,1.0,1.0,0.3,0.7667,0.0035
+WAL-UPD-DIR-R-004,"direct, no feedback",0,1.0,1.0,0.3,0.7667,0.005
+WAL-UPD-DIR-R-004,direct + graph,0,1.0,1.0,0.3,0.7667,0.0045
+WAL-UPD-SPA-A-001,code,0,1.0,1.0,0.3,0.7667,0.0034
+WAL-UPD-SPA-A-001,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.005
+WAL-UPD-SPA-A-001,code + text view,0,1.0,1.0,0.3,0.7667,0.0034
+WAL-UPD-SPA-A-001,direct,0,1.0,1.0,1.0,1.0,0.0016
+WAL-UPD-SPA-A-001,"direct, no feedback",0,1.0,1.0,1.0,1.0,0.0015
+WAL-UPD-SPA-A-001,direct + graph,0,1.0,1.0,1.0,1.0,0.0016
+WAL-UPD-SPA-A-004,code,0,1.0,1.0,0.3,0.7667,0.0045
+WAL-UPD-SPA-A-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0035
+WAL-UPD-SPA-A-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0037
+WAL-UPD-SPA-A-004,direct,1,1.0,1.0,1.0,1.0,0.0011
+WAL-UPD-SPA-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+WAL-UPD-SPA-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+WAL-UPD-SPA-R-001,code,0,1.0,1.0,0.3,0.7667,0.003
+WAL-UPD-SPA-R-001,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0039
+WAL-UPD-SPA-R-001,code + text view,0,0.0,0.0,0.0,0.0,0.0057
+WAL-UPD-SPA-R-001,direct,0,1.0,1.0,1.0,1.0,0.0066
+WAL-UPD-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0082
+WAL-UPD-SPA-R-001,direct + graph,0,1.0,1.0,1.0,1.0,0.0041
+WAL-UPD-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0031
+WAL-UPD-SPA-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0041
+WAL-UPD-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0093
+WAL-UPD-SPA-R-002,direct,0,0.9544,1.0,1.0,0.9848,0.0118
+WAL-UPD-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0118
+WAL-UPD-SPA-R-002,direct + graph,0,0.9544,1.0,1.0,0.9848,0.0076
+WAL-UPD-SPA-R-003,code,0,1.0,0.75,1.0,0.9167,0.0058
+WAL-UPD-SPA-R-003,"code, minimal prompt",0,1.0,0.75,1.0,0.9167,0.0111
+WAL-UPD-SPA-R-003,code + text view,0,1.0,0.9,0.7545,0.8848,0.0097
+WAL-UPD-SPA-R-003,direct,1,1.0,1.0,1.0,1.0,0.008
+WAL-UPD-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0048
+WAL-UPD-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0046
+WAL-UPD-SPA-R-004,code,0,1.0,1.0,0.3,0.7667,0.0095
+WAL-UPD-SPA-R-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0052
+WAL-UPD-SPA-R-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0101
+WAL-UPD-SPA-R-004,direct,1,1.0,1.0,1.0,1.0,0.0036
+WAL-UPD-SPA-R-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0049
+WAL-UPD-SPA-R-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0047
+WAL-UPD-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0031
+WAL-UPD-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0028
+WAL-UPD-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0027
+WAL-UPD-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.001
+WAL-UPD-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0012
+WAL-UPD-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0012
+WAL-UPD-TOP-A-003,code,1,1.0,1.0,1.0,1.0,0.0043
+WAL-UPD-TOP-A-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0058
+WAL-UPD-TOP-A-003,code + text view,0,1.0,0.875,1.0,0.9583,0.0104
+WAL-UPD-TOP-A-003,direct,1,1.0,1.0,1.0,1.0,0.0018
+WAL-UPD-TOP-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.002
+WAL-UPD-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+WAL-UPD-TOP-A-004,code,0,1.0,1.0,0.3,0.7667,0.0037
+WAL-UPD-TOP-A-004,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.002
+WAL-UPD-TOP-A-004,code + text view,0,1.0,1.0,0.3,0.7667,0.0046
+WAL-UPD-TOP-A-004,direct,1,1.0,1.0,1.0,1.0,0.001
+WAL-UPD-TOP-A-004,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+WAL-UPD-TOP-A-004,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+WAL-UPD-TOP-R-001,code,0,1.0,1.0,0.3,0.7667,0.0046
+WAL-UPD-TOP-R-001,"code, minimal prompt",0,1.0,1.0,0.3,0.7667,0.0038
+WAL-UPD-TOP-R-001,code + text view,0,1.0,1.0,0.3,0.7667,0.005
+WAL-UPD-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0062
+WAL-UPD-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0053
+WAL-UPD-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0038
+WAL-UPD-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.004
+WAL-UPD-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.003
+WAL-UPD-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0099
+WAL-UPD-TOP-R-002,direct,0,0.8935,1.0,1.0,0.9645,0.0111
+WAL-UPD-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0112
+WAL-UPD-TOP-R-002,direct + graph,0,0.9544,1.0,1.0,0.9848,0.007
+WAL-UPD-TOP-R-003,code,0,1.0,0.75,1.0,0.9167,0.0061
+WAL-UPD-TOP-R-003,"code, minimal prompt",0,1.0,0.75,1.0,0.9167,0.0052
+WAL-UPD-TOP-R-003,code + text view,0,1.0,0.75,1.0,0.9167,0.0101
+WAL-UPD-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0068
+WAL-UPD-TOP-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0091
+WAL-UPD-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0065
+WIN-CRE-DIR-A-001,code,0,0.7817,0.6429,0.9,0.7749,0.0159
+WIN-CRE-DIR-A-001,"code, minimal prompt",0,0.3979,0.7143,0.9,0.6707,0.0072
+WIN-CRE-DIR-A-001,code + text view,0,1.0,0.7857,0.9,0.8952,0.0109
+WIN-CRE-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0022
+WIN-CRE-DIR-A-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0039
+WIN-CRE-DIR-A-001,direct + graph,0,0.3979,1.0,1.0,0.7993,0.0029
+WIN-CRE-DIR-R-001,code,0,0.7596,0.5833,0.725,0.6893,0.0113
+WIN-CRE-DIR-R-001,"code, minimal prompt",0,0.7596,0.5,1.0,0.7532,0.0072
+WIN-CRE-DIR-R-001,code + text view,0,0.6993,0.6667,1.0,0.7887,0.012
+WIN-CRE-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0112
+WIN-CRE-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.037
+WIN-CRE-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0114
+WIN-CRE-SPA-A-001,code,0,1.0,1.0,0.86,0.9533,0.0079
+WIN-CRE-SPA-A-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0037
+WIN-CRE-SPA-A-001,code + text view,0,1.0,0.6429,0.86,0.8343,0.0163
+WIN-CRE-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.002
+WIN-CRE-SPA-A-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0014
+WIN-CRE-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0018
+WIN-CRE-TOP-A-001,code,0,1.0,1.0,0.7667,0.9222,0.0081
+WIN-CRE-TOP-A-001,"code, minimal prompt",0,1.0,1.0,0.86,0.9533,0.0046
+WIN-CRE-TOP-A-001,code + text view,0,1.0,1.0,0.7667,0.9222,0.0084
+WIN-CRE-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0012
+WIN-CRE-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0014
+WIN-CRE-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WIN-CRE-TOP-R-001,code,0,1.0,1.0,0.86,0.9533,0.0082
+WIN-CRE-TOP-R-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0069
+WIN-CRE-TOP-R-001,code + text view,0,1.0,0.75,0.86,0.87,0.019
+WIN-CRE-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0105
+WIN-CRE-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0105
+WIN-CRE-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0059
+WIN-DEL-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0039
+WIN-DEL-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0042
+WIN-DEL-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0026
+WIN-DEL-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.002
+WIN-DEL-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0022
+WIN-DEL-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WIN-DEL-DIR-R-001,code,0,1.0,1.0,0.9,0.9667,0.0045
+WIN-DEL-DIR-R-001,"code, minimal prompt",0,1.0,1.0,0.9,0.9667,0.0039
+WIN-DEL-DIR-R-001,code + text view,0,1.0,1.0,0.9,0.9667,0.0058
+WIN-DEL-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.011
+WIN-DEL-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0101
+WIN-DEL-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0062
+WIN-DEL-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0018
+WIN-DEL-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0018
+WIN-DEL-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0033
+WIN-DEL-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0041
+WIN-DEL-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0054
+WIN-DEL-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0011
+WIN-DEL-SPA-A-001,code,0,1.0,1.0,0.7667,0.9222,0.0026
+WIN-DEL-SPA-A-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0007
+WIN-DEL-SPA-A-001,code + text view,0,1.0,1.0,0.7667,0.9222,0.0022
+WIN-DEL-SPA-A-001,direct,1,1.0,1.0,1.0,1.0,0.0016
+WIN-DEL-SPA-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+WIN-DEL-SPA-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+WIN-DEL-SPA-R-001,code,1,1.0,1.0,1.0,1.0,0.0029
+WIN-DEL-SPA-R-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0013
+WIN-DEL-SPA-R-001,code + text view,0,1.0,1.0,0.0,0.6667,0.0111
+WIN-DEL-SPA-R-001,direct,1,1.0,1.0,1.0,1.0,0.0101
+WIN-DEL-SPA-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0093
+WIN-DEL-SPA-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0053
+WIN-DEL-TOP-A-001,code,0,1.0,1.0,0.7667,0.9222,0.0015
+WIN-DEL-TOP-A-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0009
+WIN-DEL-TOP-A-001,code + text view,1,1.0,1.0,1.0,1.0,0.0039
+WIN-DEL-TOP-A-001,direct,1,1.0,1.0,1.0,1.0,0.0012
+WIN-DEL-TOP-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+WIN-DEL-TOP-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WIN-DEL-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0026
+WIN-DEL-TOP-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0015
+WIN-DEL-TOP-A-002,code + text view,0,1.0,1.0,0.0,0.6667,0.0019
+WIN-DEL-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0014
+WIN-DEL-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0013
+WIN-DEL-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+WIN-DEL-TOP-R-001,code,1,1.0,1.0,1.0,1.0,0.0021
+WIN-DEL-TOP-R-001,"code, minimal prompt",0,1.0,1.0,0.0,0.6667,0.0013
+WIN-DEL-TOP-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0073
+WIN-DEL-TOP-R-001,direct,1,1.0,1.0,1.0,1.0,0.0063
+WIN-DEL-TOP-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0059
+WIN-DEL-TOP-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0013
+WIN-DEL-TOP-R-002,code,1,1.0,1.0,1.0,1.0,0.0039
+WIN-DEL-TOP-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0031
+WIN-DEL-TOP-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0047
+WIN-DEL-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0031
+WIN-DEL-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0056
+WIN-DEL-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0041
+WIN-UPD-DIR-A-001,code,0,1.0,1.0,0.6949,0.8983,0.009
+WIN-UPD-DIR-A-001,"code, minimal prompt",0,1.0,1.0,0.7118,0.9039,0.0097
+WIN-UPD-DIR-A-001,code + text view,0,1.0,1.0,0.7118,0.9039,0.011
+WIN-UPD-DIR-A-001,direct,1,1.0,1.0,1.0,1.0,0.0029
+WIN-UPD-DIR-A-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0046
+WIN-UPD-DIR-A-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0047
+WIN-UPD-DIR-A-002,code,1,1.0,1.0,1.0,1.0,0.0032
+WIN-UPD-DIR-A-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0023
+WIN-UPD-DIR-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0034
+WIN-UPD-DIR-A-002,direct,1,1.0,1.0,1.0,1.0,0.0019
+WIN-UPD-DIR-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0022
+WIN-UPD-DIR-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+WIN-UPD-DIR-A-003,code,0,0.0,0.0,0.0,0.0,0.003
+WIN-UPD-DIR-A-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0044
+WIN-UPD-DIR-A-003,code + text view,1,0.9905,1.0,1.0,0.9968,0.0086
+WIN-UPD-DIR-A-003,direct,1,1.0,1.0,1.0,1.0,0.0015
+WIN-UPD-DIR-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0015
+WIN-UPD-DIR-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0014
+WIN-UPD-DIR-R-001,code,1,1.0,1.0,1.0,1.0,0.0131
+WIN-UPD-DIR-R-001,"code, minimal prompt",0,1.0,1.0,0.9462,0.9821,0.0116
+WIN-UPD-DIR-R-001,code + text view,1,1.0,1.0,1.0,1.0,0.0077
+WIN-UPD-DIR-R-001,direct,1,1.0,1.0,1.0,1.0,0.0176
+WIN-UPD-DIR-R-001,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0991
+WIN-UPD-DIR-R-001,direct + graph,1,1.0,1.0,1.0,1.0,0.0156
+WIN-UPD-DIR-R-002,code,1,1.0,1.0,1.0,1.0,0.0021
+WIN-UPD-DIR-R-002,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0012
+WIN-UPD-DIR-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0096
+WIN-UPD-DIR-R-002,direct,1,1.0,1.0,1.0,1.0,0.0071
+WIN-UPD-DIR-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0123
+WIN-UPD-DIR-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0064
+WIN-UPD-DIR-R-003,code,0,0.0,0.0,0.0,0.0,0.0068
+WIN-UPD-DIR-R-003,"code, minimal prompt",0,0.0,0.0,0.7,0.2333,0.0037
+WIN-UPD-DIR-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0127
+WIN-UPD-DIR-R-003,direct,1,1.0,1.0,1.0,1.0,0.0076
+WIN-UPD-DIR-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0047
+WIN-UPD-DIR-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0065
+WIN-UPD-SPA-A-003,code,0,0.0,0.0,0.0,0.0,0.0042
+WIN-UPD-SPA-A-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0046
+WIN-UPD-SPA-A-003,code + text view,0,0.0,0.0,0.0,0.0,0.0045
+WIN-UPD-SPA-A-003,direct,1,1.0,1.0,1.0,1.0,0.0014
+WIN-UPD-SPA-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0018
+WIN-UPD-SPA-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.002
+WIN-UPD-SPA-R-001,code,0,0.0,0.0,0.0,0.0,0.0186
+WIN-UPD-SPA-R-001,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0083
+WIN-UPD-SPA-R-001,code + text view,0,0.0,0.0,0.0,0.0,0.0395
+WIN-UPD-SPA-R-001,direct,0,0.0,0.0,0.0,0.0,0.0105
+WIN-UPD-SPA-R-001,"direct, no feedback",0,0.0,0.0,0.0,0.0,0.0096
+WIN-UPD-SPA-R-001,direct + graph,0,0.0,0.0,0.0,0.0,0.0078
+WIN-UPD-SPA-R-002,code,1,1.0,1.0,1.0,1.0,0.0067
+WIN-UPD-SPA-R-002,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0028
+WIN-UPD-SPA-R-002,code + text view,1,1.0,1.0,1.0,1.0,0.0136
+WIN-UPD-SPA-R-002,direct,1,1.0,1.0,1.0,1.0,0.0263
+WIN-UPD-SPA-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0104
+WIN-UPD-SPA-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0066
+WIN-UPD-SPA-R-003,code,1,1.0,1.0,1.0,1.0,0.0116
+WIN-UPD-SPA-R-003,"code, minimal prompt",0,0.0,0.0,0.7,0.2333,0.007
+WIN-UPD-SPA-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0167
+WIN-UPD-SPA-R-003,direct,1,1.0,1.0,1.0,1.0,0.0035
+WIN-UPD-SPA-R-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.005
+WIN-UPD-SPA-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0069
+WIN-UPD-TOP-A-002,code,1,1.0,1.0,1.0,1.0,0.0127
+WIN-UPD-TOP-A-002,"code, minimal prompt",0,0.0464,1.0,1.0,0.6821,0.0055
+WIN-UPD-TOP-A-002,code + text view,1,1.0,1.0,1.0,1.0,0.0029
+WIN-UPD-TOP-A-002,direct,1,1.0,1.0,1.0,1.0,0.0014
+WIN-UPD-TOP-A-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0011
+WIN-UPD-TOP-A-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0015
+WIN-UPD-TOP-A-003,code,1,1.0,1.0,1.0,1.0,0.0092
+WIN-UPD-TOP-A-003,"code, minimal prompt",0,0.0,0.0,0.0,0.0,0.0028
+WIN-UPD-TOP-A-003,code + text view,0,0.9609,1.0,1.0,0.987,0.0124
+WIN-UPD-TOP-A-003,direct,1,1.0,1.0,1.0,1.0,0.0014
+WIN-UPD-TOP-A-003,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0016
+WIN-UPD-TOP-A-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0016
+WIN-UPD-TOP-R-001,code,0,1.0,1.0,0.3689,0.7896,0.0124
+WIN-UPD-TOP-R-001,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0136
+WIN-UPD-TOP-R-001,code + text view,0,0.7603,1.0,0.86,0.8734,0.0201
+WIN-UPD-TOP-R-001,direct,0,0.7603,1.0,1.0,0.9201,0.0091
+WIN-UPD-TOP-R-001,"direct, no feedback",0,0.7603,1.0,1.0,0.9201,0.0115
+WIN-UPD-TOP-R-001,direct + graph,0,0.7603,1.0,1.0,0.9201,0.0103
+WIN-UPD-TOP-R-002,code,0,0.0864,1.0,1.0,0.6955,0.0021
+WIN-UPD-TOP-R-002,"code, minimal prompt",0,0.0864,1.0,1.0,0.6955,0.0017
+WIN-UPD-TOP-R-002,code + text view,0,0.0864,1.0,1.0,0.6955,0.0077
+WIN-UPD-TOP-R-002,direct,1,1.0,1.0,1.0,1.0,0.0069
+WIN-UPD-TOP-R-002,"direct, no feedback",1,1.0,1.0,1.0,1.0,0.0953
+WIN-UPD-TOP-R-002,direct + graph,1,1.0,1.0,1.0,1.0,0.0061
+WIN-UPD-TOP-R-003,code,1,1.0,1.0,1.0,1.0,0.006
+WIN-UPD-TOP-R-003,"code, minimal prompt",1,1.0,1.0,1.0,1.0,0.0098
+WIN-UPD-TOP-R-003,code + text view,1,1.0,1.0,1.0,1.0,0.0133
+WIN-UPD-TOP-R-003,direct,1,1.0,1.0,1.0,1.0,0.0048
+WIN-UPD-TOP-R-003,"direct, no feedback",0,0.0,0.0,0.7,0.2333,0.0175
+WIN-UPD-TOP-R-003,direct + graph,1,1.0,1.0,1.0,1.0,0.0067

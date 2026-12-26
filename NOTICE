@@ -1,0 +1,7 @@
+The files in data/ and references/ are derived from the BIM-Edit dataset
+(https://huggingface.co/datasets/BIM-Edit/BIM-Edit and BIM-Edit-Tasks), published under the
+Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/).
+
+Changes: 66 reference models, 78 requests and 3 target lists were corrected (data/changes.csv lists them with the
+originals), and 208 relation tasks on four of the input models were added. The derived files are published under the
+same licence. The authors of BIM-Edit have not endorsed these changes.

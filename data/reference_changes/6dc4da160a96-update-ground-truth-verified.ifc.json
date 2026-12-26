@@ -1,0 +1,13 @@
+{
+"source": "complex/6dc4da160a96-update-ground-truth.ifc",
+"sha256": "2e3c24c1fb75d84d62e7823d114737722e88d7d5695776db81a57f7dc14f9223",
+"delete": [],
+"insert": [
+[
+2836288,
+[
+"#2836911=IFCRELSPACEBOUNDARY('1Ea194R450AgW$WDZ8y4_e',#2836843,$,$,#970,#27490,$,.PHYSICAL.,.INTERNAL.);\r\n"
+]
+]
+]
+}
