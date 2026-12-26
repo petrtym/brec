@@ -12,8 +12,11 @@ extended (see *Differences*), so scores must not be compared with published BIM-
 
 ## Browse
 
-Download `viewer.html` and open it in a browser. It shows every task with its request, the corrections made to it and the outcome
-of each condition and model. It needs no installation and works offline.
+On Anonymous GitHub, open `viewer.html`, press **JS off** above the page to turn scripts on and wait a few seconds. Or download the
+repository as a ZIP file, unpack it and open `viewer.html` in a browser. No installation or network access is needed.
+
+The page shows every task with its request, the corrections made to it and the outcome of each condition and model. For the test tasks it
+also replays the recorded runs of the code condition (`runs/`): every script the model wrote, what it returned, time and tokens.
 
 ## Install
 
@@ -21,7 +24,8 @@ Python 3.10 or later.
 
     pip install -r requirements.txt
 
-Download the BIM-Edit dataset (https://huggingface.co/datasets/BIM-Edit/BIM-Edit, folders `simple/` and `complex/`) into `BIM-Edit/`,
+The original 324 tasks are at https://huggingface.co/datasets/BIM-Edit/BIM-Edit-Tasks; this package already holds their corrected version.
+The building models are a separate dataset. Download it (https://huggingface.co/datasets/BIM-Edit/BIM-Edit, folders `simple/` and `complex/`) into `BIM-Edit/`,
 then build the 22 corrected reference models from it:
 
     python -m bimeval references --data BIM-Edit
